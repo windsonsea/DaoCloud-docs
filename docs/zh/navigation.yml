@@ -8,6 +8,7 @@ nav:
               - 功能和优势: dce/features.md
               - 适用场景: dce/scenario.md
               - 我们是 K8s 认证服务商: dce/kcsp.md
+              - 许可证续期与激活: dce/license0.md
               - Release Notes:
                   - 索引: dce/dce-rn/index.md
                   - v1.47.0-20261130 发布: dce/dce-rn/20261130.md
@@ -1535,8 +1536,7 @@ nav:
   - 视频教程:
       - 索引: videos/index.md
       - DaoCloud Enterprise:
-          - 入门:
-              - 场景化视频: videos/use-cases.md
+          - 场景化视频: videos/use-cases.md
           - 工作台:
               - 应用工作台: videos/amamba.md
           - 容器:

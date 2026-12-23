@@ -1,8 +1,7 @@
 # 安装简介
 
 DCE 商业版在容器管理、全局管理、可观测性等基础模块之上，可按需增加服务网格、微服务引擎、多云编排、数据服务中间件、镜像仓库、云边协同、容器化虚拟机等模块，
-功能更全面，更能适应各类生产环境需求。[DCE 安装手册 PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5.0-install.pdf){ .md-button }
-
+功能更全面，更能适应各类生产环境需求。
 <table>
   <thead>
     <tr>
