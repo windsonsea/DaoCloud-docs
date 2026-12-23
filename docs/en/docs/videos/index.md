@@ -34,7 +34,7 @@ This page provides video tutorials to help you quickly get started with our prod
 <div class="grid cards" markdown>
 
 - :technologist_tone1: [Register and Login](drun/login.md)
-- :octicons-cloud-16: [Compute Cloud](drun/zestu.md)
+- :octicons-cloud-16: [Compute Management](drun/zestu.md)
 - :simple-themodelsresource: [LLM Studio](drun/models.md)
 - :octicons-apps-24: [AI Apps](drun/ai-app.md)
 - :fontawesome-solid-sack-dollar: [Billing Center](drun/bills.md)

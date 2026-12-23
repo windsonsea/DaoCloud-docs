@@ -5,12 +5,12 @@ hide:
 
 # Initialize File Storage
 
-File storage in Compute Cloud is an instance-based shared storage service. All container instances created by the same user can access and share the same set of file data.
+File storage in Compute Management is an instance-based shared storage service. All container instances created by the same user can access and share the same set of file data.
 File storage is mainly used to store data, source code, and other files. You can regularly upload important files to file storage for safekeeping.
 
 !!! note
 
-    By default, Compute Cloud provides each user with **20 GB of free space**, and the quota is configured by the operator of your deployment environment. Elastic scaling is supported. Additional capacity is billed daily. If usage is less than one day, charges are based on actual usage time, accurate to the second.
+    By default, Compute Management provides each user with **20 GB of free space**, and the quota is configured by the operator of your deployment environment. Elastic scaling is supported. Additional capacity is billed daily. If usage is less than one day, charges are based on actual usage time, accurate to the second.
 
 Initializing file storage means performing the first-time configuration and preparation of file storage resources after they are created, so that container instances or applications can access and use them normally.
 This process usually includes allocating the storage path, setting access permissions, mounting to a specified container instance or node, and importing a directory structure or initial data according to business needs.
@@ -20,12 +20,12 @@ This operation is usually performed when creating a new project, deploying an ap
 
 ## Prerequisites
 
-- Signed in to Compute Cloud
+- Signed in to Compute Management
 - Account balance ≥ ¥0
 
 ## Steps to Operate
 
-1. Log in to Compute Cloud, go to **File Storage**, select a nearby region,
+1. Log in to Compute Management, go to **File Storage**, select a nearby region,
    and click **Initialize file storage** to start the initialization.
 
     ![Initialize File Storage 1](../images/storage01.png)

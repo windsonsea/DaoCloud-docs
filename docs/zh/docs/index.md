@@ -154,7 +154,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
             <span class="tf-arch-card-tip">推理加速与引擎管理</span>
           </a>
           <a class="tf-arch-card tf-arch-card--model" href="tf/zestu/">
-            <span class="tf-arch-card-title">算力管理平台</span>
+            <span class="tf-arch-card-title">算力管理</span>
             <span class="tf-arch-card-tip">异构算力纳管与调度</span>
           </a>
         </div>
@@ -478,7 +478,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
     - [AI 应用](tf/dak/)
     - [大模型服务平台](tf/hydra/intro/)
     - [推理加速](tf/inferx/)
-    - [算力管理平台](tf/zestu/)
+    - [算力管理](tf/zestu/)
 
 - :material-server:{ .lg .middle } __容器__
 
@@ -538,7 +538,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI 应用</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>大模型服务平台</a>
       <a class="doc-marquee__chip" href="tf/inferx/"><span class="doc-marquee__dot"></span>推理加速</a>
-      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>算力管理平台</a>
+      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>算力管理</a>
       <a class="doc-marquee__chip" href="kpanda/intro/"><span class="doc-marquee__dot"></span>容器管理</a>
       <a class="doc-marquee__chip" href="kairship/intro/"><span class="doc-marquee__dot"></span>多云编排</a>
       <a class="doc-marquee__chip" href="kangaroo/intro/"><span class="doc-marquee__dot"></span>镜像仓库</a>
@@ -552,7 +552,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI 应用</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>大模型服务平台</a>
       <a class="doc-marquee__chip" href="tf/inferx/"><span class="doc-marquee__dot"></span>推理加速</a>
-      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>算力管理平台</a>
+      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>算力管理</a>
       <a class="doc-marquee__chip" href="kpanda/intro/"><span class="doc-marquee__dot"></span>容器管理</a>
       <a class="doc-marquee__chip" href="kairship/intro/"><span class="doc-marquee__dot"></span>多云编排</a>
       <a class="doc-marquee__chip" href="kangaroo/intro/"><span class="doc-marquee__dot"></span>镜像仓库</a>
@@ -600,7 +600,7 @@ DaoCloud 是全球 AI 领域的开源先锋，致力于通过云原生技术加�
   <div class="tf-relation-box tf-relation-box--tf">
     <div class="tf-relation-box-title"><a class="tf-relation-box-link" href="tf/">d.run Token 工厂效能平台 · 面向智算中心的 Token 生产与经营系统</a></div>
     <div class="tf-relation-box-sub">用户/管理员双视图 · 把算力转化为可计量、可交易、可运营的 Token 产能</div>
-    <div class="tf-relation-box-detail">大模型服务平台 · AI 应用 (RAG) · 推理加速 · 算力管理平台 · Copilot/驾驶舱/费用中心</div>
+    <div class="tf-relation-box-detail">大模型服务平台 · AI 应用 (RAG) · 推理加速 · 算力管理 · Copilot/驾驶舱/费用中心</div>
   </div>
 
   <div class="tf-relation-arrow">▲</div>

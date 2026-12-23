@@ -12,15 +12,15 @@ With My Images, you can:
 
 !!! note
 
-    By default, Compute Cloud provides each user with **50 GB** of free image storage; the quota is configured by the operator of your deployment environment. For additional quota, contact the operator of your deployment environment.
+    By default, Compute Management provides each user with **50 GB** of free image storage; the quota is configured by the operator of your deployment environment. For additional quota, contact the operator of your deployment environment.
 
 ## Prerequisites
 
-- Signed in to Compute Cloud
+- Signed in to Compute Management
 
 ## Initialize Image Repository
 
-1. Log in to Compute Cloud, go to **My Images**, select a region, and click **Initialize Image Repository**.
+1. Log in to Compute Management, go to **My Images**, select a region, and click **Initialize Image Repository**.
 
     <!-- ![My Images](../images/image01.png) -->
 
@@ -43,7 +43,7 @@ To create a new container instance using a saved image:
 
 ## Delete Image or Image Tags
 
-1. In **Compute Cloud** -> **My Images**, find the image you want to delete and click **Delete** in the action column.
+1. In **Compute Management** -> **My Images**, find the image you want to delete and click **Delete** in the action column.
 
     <!-- ![Delete Image](../images/image06.png) -->
 

@@ -5,7 +5,7 @@ hide:
 
 # Compute Market
 
-The compute market is the resource selection entry provided by Compute Cloud,
+The compute market is the resource selection entry provided by Compute Management,
 showing the GPU compute resources and supporting services connected by the operator of your
 deployment environment. Users can browse, filter, and select suitable resource types and
 billing methods to create container instances based on their actual needs.

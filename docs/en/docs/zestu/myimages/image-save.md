@@ -10,7 +10,7 @@ There are four methods available: **manual save**, **shutdown save**, **schedule
 
 ## Manual Image Save
 
-Go to **Compute Cloud** → **Container Instances**, find the container instance you want to save, click the **┇** icon on the right, and select **Save Image** from the dropdown.  
+Go to **Compute Management** → **Container Instances**, find the container instance you want to save, click the **┇** icon on the right, and select **Save Image** from the dropdown.  
 Fill in the image name and tags, then click **OK**.
 
 <!-- ![Manual Save](../images/image04.png)

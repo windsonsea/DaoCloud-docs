@@ -3,9 +3,9 @@ hide:
   - toc
 ---
 
-# Compute Cloud Frequently Asked Questions
+# Compute Management Frequently Asked Questions
 
-This page lists some common issues you may encounter in Compute Cloud (Zestu) and provides convenient troubleshooting solutions.
+This page lists some common issues you may encounter in Compute Management (Zestu) and provides convenient troubleshooting solutions.
 
 - [Inconsistent GPU Memory Issue](#GPUMemory)
 

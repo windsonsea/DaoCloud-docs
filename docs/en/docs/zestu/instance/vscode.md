@@ -1,7 +1,7 @@
 # VSCode
 
 **VSCode** (Visual Studio Code) is a cross-platform code editor developed by Microsoft. It's free, open-source, and supports a rich ecosystem of extensions.  
-On Compute Cloud, you can either use the cloud-based version of VSCode or connect to remote container instances using the **Remote-SSH** plugin from your local VSCode.
+On Compute Management, you can either use the cloud-based version of VSCode or connect to remote container instances using the **Remote-SSH** plugin from your local VSCode.
 
 ## Using VSCode on d.run
 

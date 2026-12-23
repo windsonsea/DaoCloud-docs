@@ -107,11 +107,11 @@ Audit items of each platform module, helping administrators understand the opera
 
     [:arrow_forward: View details](virtnest.md)
 
-- :material-cloud-check:{ .lg .middle } __Compute Cloud__
+- :material-cloud-check:{ .lg .middle } __Compute Management__
 
     ---
 
-    Audit items of the Compute Cloud module.
+    Audit items of the Compute Management module.
 
     [:arrow_forward: View details](zestu.md)
 </div>

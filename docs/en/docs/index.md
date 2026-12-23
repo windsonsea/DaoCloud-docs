@@ -149,7 +149,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
             <span class="tf-arch-card-tip">Inference acceleration and engine management</span>
           </a>
           <a class="tf-arch-card tf-arch-card--model" href="tf/zestu/">
-            <span class="tf-arch-card-title">Compute Cloud</span>
+            <span class="tf-arch-card-title">Compute Management</span>
             <span class="tf-arch-card-tip">Heterogeneous compute management and scheduling</span>
           </a>
         </div>
@@ -471,7 +471,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
     - [AI Apps](tf/dak/)
     - [LLM Studio](tf/hydra/intro/)
     - [Turbo Inference](tf/inferx/)
-    - [Compute Cloud](tf/zestu/)
+    - [Compute Management](tf/zestu/)
 
 - :material-server:{ .lg .middle } __Containers__
 
@@ -527,7 +527,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI Apps</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>LLM Studio</a>
       <a class="doc-marquee__chip" href="tf/inferx/"><span class="doc-marquee__dot"></span>Turbo Inference</a>
-      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>Compute Cloud</a>
+      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>Compute Management</a>
       <a class="doc-marquee__chip" href="kpanda/intro/"><span class="doc-marquee__dot"></span>Container Management</a>
       <a class="doc-marquee__chip" href="kairship/intro/"><span class="doc-marquee__dot"></span>Multicloud Management</a>
       <a class="doc-marquee__chip" href="kangaroo/intro/"><span class="doc-marquee__dot"></span>Container Registry</a>
@@ -541,7 +541,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
       <a class="doc-marquee__chip" href="tf/dak/"><span class="doc-marquee__dot"></span>AI Apps</a>
       <a class="doc-marquee__chip" href="tf/hydra/intro/"><span class="doc-marquee__dot"></span>LLM Studio</a>
       <a class="doc-marquee__chip" href="tf/inferx/"><span class="doc-marquee__dot"></span>Turbo Inference</a>
-      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>Compute Cloud</a>
+      <a class="doc-marquee__chip" href="tf/zestu/"><span class="doc-marquee__dot"></span>Compute Management</a>
       <a class="doc-marquee__chip" href="kpanda/intro/"><span class="doc-marquee__dot"></span>Container Management</a>
       <a class="doc-marquee__chip" href="kairship/intro/"><span class="doc-marquee__dot"></span>Multicloud Management</a>
       <a class="doc-marquee__chip" href="kangaroo/intro/"><span class="doc-marquee__dot"></span>Container Registry</a>
@@ -589,7 +589,7 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
   <div class="tf-relation-box tf-relation-box--tf">
     <div class="tf-relation-box-title"><a class="tf-relation-box-link" href="tf/">d.run Token Factory · Token production &amp; operations for AI compute centers</a></div>
     <div class="tf-relation-box-sub">Dual user/admin views · Turns compute into measurable, tradable, revenue-ready Token capacity</div>
-    <div class="tf-relation-box-detail">LLM Studio · AI Apps (RAG) · Inference (InferX) · Compute Cloud · Copilot / Business Cockpit / Billing Center</div>
+    <div class="tf-relation-box-detail">LLM Studio · AI Apps (RAG) · Inference (InferX) · Compute Management · Copilot / Business Cockpit / Billing Center</div>
   </div>
 
   <div class="tf-relation-arrow">▲</div>

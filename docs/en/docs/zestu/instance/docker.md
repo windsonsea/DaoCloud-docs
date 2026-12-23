@@ -1,7 +1,7 @@
 # Container Instance Docker Features
 
 The Docker feature of container instances gives developers powerful containerized development
-capabilities in the Compute Cloud environment. By enabling the Docker feature, users can create,
+capabilities in the Compute Management environment. By enabling the Docker feature, users can create,
 manage, and run Docker containers inside a container instance, enabling more flexible
 development environment configuration and application deployment.
 
@@ -19,7 +19,7 @@ such as Docker buildx and Compose to meet containerized development needs in com
 
 Enable the Docker feature when creating a container instance:
 
-1. Log in to Compute Cloud, go to **Container Instances**, and click the **Create** button.
+1. Log in to Compute Management, go to **Container Instances**, and click the **Create** button.
 2. On the creation page, find the **Advanced Configuration** option and expand the advanced configuration panel.
 3. In the advanced configuration, select the **Enable Docker** option.
 4. After completing the other configurations, click **OK** to create the instance.
@@ -171,7 +171,7 @@ docker run --gpus device=0 -it nvidia/cuda:11.8-devel-ubuntu20.04
 
 ### Supported GPUs
 
-d.run Compute Cloud supports multiple GPU vendors:
+d.run Compute Management supports multiple GPU vendors:
 
 - **NVIDIA GPUs**: Support CUDA acceleration and are compatible with mainstream deep learning frameworks.
 - **MetaX GPUs**: A domestic GPU solution that supports AI computing acceleration.
@@ -293,11 +293,11 @@ docker compose logs
 
 ## Access Image Registries
 
-The Docker feature of container instances supports accessing the Compute Cloud image registry as well as other public and private image registries.
+The Docker feature of container instances supports accessing the Compute Management image registry as well as other public and private image registries.
 
-### Compute Cloud Image Registry
+### Compute Management Image Registry
 
-Compute Cloud provides a built-in image registry service where users can store and manage custom images.
+Compute Management provides a built-in image registry service where users can store and manage custom images.
 
 #### Access the Registry
 
@@ -323,7 +323,7 @@ docker push ${REGISTRY_URL}/my-namespace/my-app:latest
 Configure authentication manually:
 
 ```bash
-# Log in to the Compute Cloud image registry
+# Log in to the Compute Management image registry
 docker login "<your-registry-host>" -u your-username
 
 # Enter the password
@@ -392,4 +392,4 @@ Common issues and solutions:
 
 By using the Docker feature of container instances properly, developers can build flexible and
 efficient containerized development and deployment environments, and make full use of the
-computing resources and storage capabilities of the Compute Cloud platform.
+computing resources and storage capabilities of the Compute Management platform.

@@ -11,17 +11,17 @@ This model is ideal for:
 - **Guaranteed resources**: Ensure that key workloads always have the GPU capacity they need, avoiding downtime due to resource shortages.
 
 Unlike pay-as-you-go instances, annual and monthly instances retain GPU resources even when powered off. You can restart them instantly without waiting for allocation.  
-Plus, Compute Cloud offers flexible auto-renewal and management features to help you optimize both cost and resource usage.
+Plus, Compute Management offers flexible auto-renewal and management features to help you optimize both cost and resource usage.
 
 ## Prerequisites
 
-- A signed-in [Compute Cloud](../index.md) account (the entry address depends on your deployment environment).  
+- A signed-in [Compute Management](../index.md) account (the entry address depends on your deployment environment).  
 - An account balance or available quota that covers your chosen subscription.  
 - A clear understanding of your GPU resource and configuration needs.
 
 ## How to Subscribe
 
-1. Sign in to Compute Cloud. By default, you’ll land in the **Compute Marketplace**, where **Annual/Monthly** billing is available.  
+1. Sign in to Compute Management. By default, you’ll land in the **Compute Marketplace**, where **Annual/Monthly** billing is available.  
    Choose the GPU type you need and click **Buy Now**; or switch to **Container Instances** and click **Create**.
 
 
@@ -57,7 +57,7 @@ When selecting annual/monthly billing, configure the following:
 
 After creating an instance, you can update the auto-renewal mode at any time:
 
-1. Go to **Compute Cloud** -> **Container Instances** and locate your instance.  
+1. Go to **Compute Management** -> **Container Instances** and locate your instance.  
 2. Click the instance menu and select **Change Renewal Mode**.  
 3. Adjust the renewal type and duration as needed.
 

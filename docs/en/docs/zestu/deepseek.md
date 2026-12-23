@@ -1,21 +1,21 @@
 # Five-Step Deployment of DeepSeek Multimodal Model
 
-This article introduces how to directly use DeepSeek through container instances in the Compute Cloud module, and how to perform secondary algorithm development via Jupyter, VSCode, and SSH.
+This article introduces how to directly use DeepSeek through container instances in the Compute Management module, and how to perform secondary algorithm development via Jupyter, VSCode, and SSH.
 
 !!! note
 
-    The DeepSeek-ai/Janus-Pro-7B-ComfyUI WebUI version of the text-to-image model launched on Compute Cloud
+    The DeepSeek-ai/Janus-Pro-7B-ComfyUI WebUI version of the text-to-image model launched on Compute Management
     supports both Multimodal Understanding and Text-to-Image Generation services.
     After deployment, it can be accessed and used directly through **port 10002**.
 
 ## Prerequisites
 
-- Signed in to [Compute Cloud](../index.md)
+- Signed in to [Compute Management](../index.md)
 - Account balance or available quota meets the requirement of the selected resource type
 
 ## Create DeepSeek Instance
 
-1. Sign in to Compute Cloud and enter the **Compute Market**. On the Compute Market page, select the compute specification, click **Buy Now**, and proceed to the container instance creation page.
+1. Sign in to Compute Management and enter the **Compute Market**. On the Compute Market page, select the compute specification, click **Buy Now**, and proceed to the container instance creation page.
 
     !!! tip
 

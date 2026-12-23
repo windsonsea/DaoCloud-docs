@@ -122,7 +122,7 @@ nav:
                   - Deploy a PD-disaggregated GLM 5.3 Service: tf/inferx/best-practice/llm-d-pd-glm.md
                   - Expose Model Services (Hydra/Knoway): tf/inferx/best-practice/export-by-hydra.md
               - FAQs: tf/inferx/faqs.md
-          - Compute Cloud:
+          - Compute Management:
               - tf/zestu/index.md
               - Container Instance:
                   - Create Container Instance: tf/zestu/instance.md

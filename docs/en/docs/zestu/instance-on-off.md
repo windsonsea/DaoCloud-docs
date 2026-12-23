@@ -14,7 +14,7 @@ Prerequisites: A container instance has been created and is currently running.
 
 The steps are as follows:
 
-1. Log in to Compute Cloud, go to **Container Instances** ,
+1. Log in to Compute Management, go to **Container Instances** ,
    select a running instance, click the **┇** on the right side of the list,
    and choose **Power Off** from the dropdown list.
 
@@ -37,7 +37,7 @@ Prerequisites: A container instance has been created and is currently powered of
 
 The steps are as follows:
 
-1. Log in to Compute Cloud, go to **Container Instances** ,
+1. Log in to Compute Management, go to **Container Instances** ,
    select a powered-off instance, click the **┇** on the right side of the list,
    and choose **Start Instance** from the dropdown list.
 

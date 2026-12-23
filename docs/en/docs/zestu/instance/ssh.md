@@ -129,7 +129,7 @@ You can either copy the key manually from the terminal or use one of the followi
 
 ### Step 4: Add SSH Key on the Platform
 
-1. Log in to the **Compute Cloud** UI, and go to **User Center** → **SSH Keys**.
+1. Log in to the **Compute Management** UI, and go to **User Center** → **SSH Keys**.
 
     <!-- ![ssh3](../images/ssh3.png) -->
 

@@ -19,12 +19,12 @@ In short, container instances provide a flexible, convenient, and efficient comp
 
 ## Prerequisites
 
-- Signed in to Compute Cloud (the entry address depends on your deployment environment)
+- Signed in to Compute Management (the entry address depends on your deployment environment)
 - Account balance or available quota meets the requirement of the selected resource type
 
 ## Steps
 
-1. Sign in to Compute Cloud, which defaults to the **Compute Market** .
+1. Sign in to Compute Management, which defaults to the **Compute Market** .
    You can choose the required GPU type and click **Buy Now** ; 
    or switch to **Container Instances** and click the **Create** button to create a new instance.
 

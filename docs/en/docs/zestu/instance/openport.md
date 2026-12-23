@@ -5,18 +5,18 @@ hide:
 
 # Access Management
 
-Access Management in Compute Cloud enables users to expose services to the public internet. It allows exposing any container port externally—except for reserved ports: **22/5555/6666/10001/10002**.
+Access Management in Compute Management enables users to expose services to the public internet. It allows exposing any container port externally—except for reserved ports: **22/5555/6666/10001/10002**.
 
 This guide uses **nginx** as an example to demonstrate how to open a port using the container instance's access management feature. The generated external access URL can be used by anyone to access the service.
 
 ## Prerequisites
 
-- Signed in to [Compute Cloud](../../index.md)
-- A container instance has already been [created via Compute Cloud](../instance.md), and its status is **Running**
+- Signed in to [Compute Management](../../index.md)
+- A container instance has already been [created via Compute Management](../instance.md), and its status is **Running**
 
 ## Steps
 
-1. Log in to your **d.run** account. In the top navigation bar, click **Compute Cloud**, then click **Container Instances** in the left sidebar. Choose the container instance you want to configure.
+1. Log in to your **d.run** account. In the top navigation bar, click **Compute Management**, then click **Container Instances** in the left sidebar. Choose the container instance you want to configure.
 
     <!-- ![Container Instance List](../images/ins1.png) -->
 

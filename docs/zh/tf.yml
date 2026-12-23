@@ -134,7 +134,7 @@ nav:
                   - 部署 PD 分离的 GLM 5.3 模型: tf/inferx/best-practice/llm-d-pd-glm.md
                   - 对外暴露模型服务(Hydra/Knoway): tf/inferx/best-practice/export-by-hydra.md
               - FAQ: tf/inferx/faqs.md
-          - 算力云:
+          - 算力管理:
               - tf/zestu/index.md
               - 容器实例:
                   - 创建容器实例: tf/zestu/instance.md

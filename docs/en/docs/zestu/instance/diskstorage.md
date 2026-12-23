@@ -4,7 +4,7 @@ Disk storage provides the foundational storage for container instances and is di
 
 ## System Disk
 
-The system disk serves as the container's root filesystem (rootfs). Compute Cloud provides each container instance with **30 GB of free system disk space**. Key features include:
+The system disk serves as the container's root filesystem (rootfs). Compute Management provides each container instance with **30 GB of free system disk space**. Key features include:
 
 - **Basic Functionality**: The system disk can be saved as an image. For details, see [Save Image](../myimages/image-save.md). After a restart, the container will use the saved image.
 - **Advanced Functionality**: Developer instance system disks offer persistent storage. Data and environment settings are preserved even after shutdown or reboot. Once a developer instance is deleted, the system disk storage will be cleared. (Contact your administrator if you wish to use this feature.)

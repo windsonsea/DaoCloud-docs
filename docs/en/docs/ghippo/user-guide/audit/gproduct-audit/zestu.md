@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-# Audit Items of Compute Cloud
+# Audit Items of Compute Management
 
 | Events | Resource Type |
 | --- | --- |

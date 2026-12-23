@@ -8,7 +8,7 @@ The container instance has been created and is in the **Stopped** state.
 
 ## Steps
 
-1. Go to **Compute Cloud** -> **Container Instances**, find an instance in the **Stopped** state, click the **┇** on the right side of the list, and choose **Update** from the dropdown list.
+1. Go to **Compute Management** -> **Container Instances**, find an instance in the **Stopped** state, click the **┇** on the right side of the list, and choose **Update** from the dropdown list.
 
     ![Update configuration entry](./images/instance-update-entry-en.png)
 

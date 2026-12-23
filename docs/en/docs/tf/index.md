@@ -63,7 +63,7 @@ d.run Token Factory is an integrated platform built by DaoCloud for AI intellige
         <span class="tf-arch-card-tip">Inference acceleration and engine management</span>
       </a>
       <a class="tf-arch-card tf-arch-card--model" href="zestu/">
-        <span class="tf-arch-card-title">Compute Cloud</span>
+        <span class="tf-arch-card-title">Compute Management</span>
         <span class="tf-arch-card-tip">Heterogeneous compute management and scheduling</span>
       </a>
     </div>

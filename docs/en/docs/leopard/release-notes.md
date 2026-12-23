@@ -8,7 +8,7 @@ This page lists the release notes for Billing Center to help you understand the 
 
 !!! warning "Upgrade Notice"
 
-    Upgrade Compute Cloud to v0.19.0 before upgrading Billing Center to v0.20.0. If upgrading both components together, suspend subscription-based startup until both components are ready to prevent instances from starting despite failed renewal payments. See [Upgrade Notes](https://docs.daocloud.io/en/dce/dce-rn/20261130/#upgrade-notes).
+    Upgrade Compute Management to v0.19.0 before upgrading Billing Center to v0.20.0. If upgrading both components together, suspend subscription-based startup until both components are ready to prevent instances from starting despite failed renewal payments. See [Upgrade Notes](https://docs.daocloud.io/en/dce/dce-rn/20261130/#upgrade-notes).
 
 - **New** Sub-account credit limits now include vouchers: when a sub-account with credit limits enabled makes a purchase, the amount offset by vouchers also counts toward the limit, and bills paid entirely with vouchers are counted as well. When the limit becomes negative, an arrears notification is sent to the sub-account.
 - **New** Sub-account limits are validated first when placing an order; if both the sub-account limit and the primary account balance are insufficient, `INSUFFICIENT_BALANCE_AND_VIRTUAL_BALANCE` is returned.
@@ -31,7 +31,7 @@ This page lists the release notes for Billing Center to help you understand the 
 - **New** Consumption record APIs: consumption summaries for primary and standalone accounts, sub-account consumption, per-user consumption breakdowns, and active users (sortable by consumption amount or active days).
 - **New** Consumption statistics APIs: platform-wide consumption and active user count by hour, day, week, month, and year.
 - **New** Support for exporting platform consumption details and user consumption summaries to Excel files.
-- **New** Billing cycle records include runtime information about Compute Cloud instances.
+- **New** Billing cycle records include runtime information about Compute Management instances.
 - **New** The `UserState` API adds the `cash_amount` field, returning the available cash balance excluding vouchers.
 - **New** Voucher groups add a type field and detail API; the voucher list supports filtering by group type (ungrouped vouchers are treated as platform vouchers), and the group list supports filtering by activation status.
 - **New** The operations console SKU batch query API (`POST /products/sku-infos/query`) supports filtering by multiple products and regions, and SKU list items add the `product` field.

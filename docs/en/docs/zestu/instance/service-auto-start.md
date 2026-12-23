@@ -1,12 +1,12 @@
 # Auto-Start Services in Container Instances
 
-Each container instance in Compute Cloud includes an **s6 supervisor daemon** that automatically starts designated services at boot time.  
+Each container instance in Compute Management includes an **s6 supervisor daemon** that automatically starts designated services at boot time.  
 To enable auto-start for your custom service, simply register it with **s6**.
 
 ## Prerequisites
 
-- Signed in to [Compute Cloud](../../index.md)  
-- A container instance has been [created via Compute Cloud](../instance.md), and its status is **Running**
+- Signed in to [Compute Management](../../index.md)  
+- A container instance has been [created via Compute Management](../instance.md), and its status is **Running**
 
 ## Register a Custom Service
 
