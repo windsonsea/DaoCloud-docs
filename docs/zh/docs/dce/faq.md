@@ -1429,10 +1429,10 @@
     ```
 
     如果详细信息涉及存储，如 PVC、PV、SC 等，请检查 SC 状态。
-    问题未解决时，应[咨询开发人员](../install/index.md#_4)。
+    问题未解决时，应[咨询开发人员](../install/index.md#_3)。
 
     如果详细信息涉及设备，如 KVM、GPU 等，请核实目标集群节点是否完成了[依赖条件](../virtnest/install/install-dependency.md)检查。
-    若所有依赖已安装，应[咨询开发人员](../install/index.md#_4)。
+    若所有依赖已安装，应[咨询开发人员](../install/index.md#_3)。
 
     **案例 1**
 
@@ -1465,7 +1465,7 @@
 
     若 VM 创建成功但无法使用，应在界面上检查 VM 的 VNC 页面是否正常。
     若显示但仅限启动信息，请检查[依赖条件](../virtnest/install/install-dependency.md)。
-    若依赖条件齐全，应[咨询开发人员](../install/index.md#_4)。
+    若依赖条件齐全，应[咨询开发人员](../install/index.md#_3)。
 
     若 VNC 页面显示异常，应使用以下命令查看 VM 详细信息：
 
@@ -1474,11 +1474,11 @@
     ```
 
     当详细信息涉及存储信息，如 PVC、PV、SC 等，应检查 SC 状态。
-    问题未解决时，应[咨询开发人员](../install/index.md#_4)。
+    问题未解决时，应[咨询开发人员](../install/index.md#_3)。
 
     **VNC 可以启动但网络无法访问**
 
-    按照下面流程进行排查，将相关信息记录下来，反馈给[开发人员](../install/index.md#_4)。
+    按照下面流程进行排查，将相关信息记录下来，反馈给[开发人员](../install/index.md#_3)。
     在 VM 所在集群中执行以下操作：
 
     1. 获取 VM 的 Pod IP
@@ -1493,18 +1493,18 @@
         ssh your-vm-username@xx.xx.xx.xx
         ```
 
-        如果无法访问，请[咨询开发人员](../install/index.md#_4)。
+        如果无法访问，请[咨询开发人员](../install/index.md#_3)。
 
     3. 检查 VM 使用的网络模式
 
-        如果是默认网络模式（masquerade），[咨询开发人员](../install/index.md#_4)。
+        如果是默认网络模式（masquerade），[咨询开发人员](../install/index.md#_3)。
 
         如果是 bridge + ovs，需要确认以下信息。
 
         - 检查 Spiderpool 是否安装成功，并且确保安装在 `kube-system` 命名空间下。
         - ovs 安装成功，并且 ovs bridge 配置成功。
 
-        若以上信息确认无误，请[咨询开发人员](../install/index.md#_4)。
+        若以上信息确认无误，请[咨询开发人员](../install/index.md#_3)。
 
 ??? "Windows 虚拟机无法识别新增磁盘"
 
