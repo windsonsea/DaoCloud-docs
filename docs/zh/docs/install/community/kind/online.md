@@ -2,10 +2,6 @@
 
 本页说明如何使用 kind 集群实现新手尝鲜在线安装 DCE 社区版。
 
-!!! note
-
-    点击[在线安装社区版](../../../videos/install.md#_2)可观看视频演示。
-
 ## 准备工作
 
 - 准备一台机器，机器资源建议：CPU > 8 核、内存 > 12 GB、磁盘空间 > 100 GB。
@@ -194,7 +190,7 @@ precheck pass..
 !!! success
 
     - 请记录好提示的 URL，方便下次访问。
-    - 成功安装 DCE 社区版后，请[申请社区免费体验](../../../dce/license0.md)。
+    - 成功安装 DCE 社区版后，既有用户可参考[许可证续期与激活说明](../../../dce/license0.md)。
     - 如果安装过程中遇到什么问题，欢迎扫描二维码，与开发者畅快交流：
     
         ![社区版交流群](https://docs.daocloud.io/daocloud-docs-images/docs/images/assist.png)

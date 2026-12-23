@@ -1,10 +1,7 @@
 # 安装简介
 
-DCE 分为社区版和商业版。
-
-- 社区版包括容器管理、全局管理、可观测性三大模块，可永久免费使用。[DCE 社区版安装手册 PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5-community.pdf){ .md-button }
-- 商业版在社区版的基础上可按需增加服务网格、微服务引擎、多云编排、数据服务中间件、镜像仓库、云边协同、容器化虚拟机等模块，
-  功能更全面，更能适应各类生产环境需求。[DCE 商业版安装手册 PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5.0-install.pdf){ .md-button }
+DCE 商业版在容器管理、全局管理、可观测性等基础模块之上，可按需增加服务网格、微服务引擎、多云编排、数据服务中间件、镜像仓库、云边协同、容器化虚拟机等模块，
+功能更全面，更能适应各类生产环境需求。[DCE 安装手册 PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/dce5.0-install.pdf){ .md-button }
 
 <table>
   <thead>
@@ -16,22 +13,8 @@ DCE 分为社区版和商业版。
   </thead>
   <tbody>
     <tr>
-      <td>社区版</td>
-      <td>
-        <ul>
-          <li><a href="../ghippo/intro/">全局管理</a></li>
-          <li><a href="../kpanda/intro/">容器管理</a></li>
-          <li><a href="../insight/intro/">可观测性</a></li>
-        </ul>
-      </td>
-      <td>
-        <a href="../dce/license0/">永久免费授权</a>，3 个模块会保持持续更新，可随时
-        <a href="https://docs.daocloud.io/download/#_3">下载子模块的离线包</a>
-      </td>
-    </tr>
-    <tr>
       <td>商业版</td>
-      <td><p>社区版上增加：</p>
+      <td><p>包含模块：</p>
         <ul>
           <li><a href="../amamba/intro/"><span style="white-space: nowrap;">应用工作台</span></a></li>
           <li><a href="../kairship/intro/">多云编排</a></li>
@@ -53,46 +36,6 @@ DCE 分为社区版和商业版。
     </tr>
   </tbody>
 </table>
-
-## 社区版安装流程
-
-DCE 社区版的安装流程如下图：
-
-```mermaid
-flowchart TB
-
-subgraph second[使用说明]
-    direction TB
-    free[申请免费体验] --- kpanda[容器管理]
-    kpanda --- ghippo[全局管理]
-    ghippo --- insight[可观测性]
-    insight -.- ask[提问!!!]
-end
-
-subgraph first[安装社区版]
-    direction TB
-    plan[资源规划] --> k8s[准备 K8s 集群]
-    k8s --> tools[安装依赖项]
-    tools -.-> kind[通过 kind 集群<br>在线安装]
-    tools -.-> s1[通过标准 k8s 集群<br>在线安装]
-    tools -.-> s2[通过标准 k8s 集群<br>离线安装]
-end
-
-start([fa:fa-user DCE 社区版<br>安装和使用流程]) --> first
-start --> second
-
-click plan "community/resources/"
-click k8s "community/kind/online/#kind"
-click tools "install-tools/"
-click kind "community/kind/online/"
-click s1 "community/k8s/online/"
-click s2 "community/k8s/offline/"
-click kpanda "../kpanda/intro/"
-click ghippo "../ghippo/intro/"
-click insight "../insight/intro/"
-click free "../dce/license0/"
-click ask "#_4"
-```
 
 ## 商业版安装流程
 
@@ -171,9 +114,6 @@ click other "os-install/otherlinux/"
 DCE 的安装流程可能会有变更。请收藏此页，关注更新动态，更多操作文档也在制作之中。
 
 - 若有任何安装或使用问题，请[提出反馈](https://github.com/DaoCloud/DaoCloud-docs/issues)。
-- 欢迎扫描二维码，与开发者畅快交流：
-
-    ![社区版交流群](https://docs.daocloud.io/daocloud-docs-images/docs/images/assist.png)
 
 [下载中心](https://docs.daocloud.io/download/){ .md-button }
 [了解 Token 工厂效能平台](https://docs.daocloud.io/tf/){ .md-button }

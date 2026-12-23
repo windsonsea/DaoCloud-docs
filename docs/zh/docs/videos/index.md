@@ -11,7 +11,6 @@ hide:
 
 <div class="grid cards" markdown>
 
-- :fontawesome-solid-jet-fighter-up: **安装** [安装社区版和商业版](install.md)
 - :octicons-heart-fill-24: **场景化视频** [实际场景化视频教程](use-cases.md)
 - :material-microsoft-azure-devops: **应用工作台** [CI/CD 流水线](amamba.md)
 - :octicons-container-16: **容器管理** [集群、节点、负载等基础设施](kpanda.md)

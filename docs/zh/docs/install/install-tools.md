@@ -2,7 +2,6 @@
 
 安装 DCE 之前，需要先安装一些依赖项。
 
-- 对于社区版，请在 K8s Master 节点上安装依赖项。
 - 对于商业版，请在[火种节点](./commercial/deploy-arch.md)上安装依赖项。
 
 !!! note
@@ -38,12 +37,6 @@
 
 2. 开始在线安装前置依赖。
 
-    - 对于社区版
-
-        ```bash
-        bash install_prerequisite_${VERSION}.sh online community
-        ```
-
     - 对于商业版
 
         ```bash
@@ -78,14 +71,6 @@
 
 3. 将下载的这些离线包上传到一台 K8s 集群控制平面节点，执行离线安装。
 
-    - 对于社区版
-
-        ```bash
-        export BINARY_TAR=prerequisite_${VERSION}_amd64.tar.gz
-        chmod +x install_prerequisite_${VERSION}.sh
-        ./install_prerequisite_${VERSION}.sh offline community
-        ```
-
     - 对于商业版
 
         ```bash
@@ -94,4 +79,4 @@
         ./install_prerequisite_${VERSION}.sh offline full
         ```
 
-接下来就可以安装 DCE [社区版](community/resources.md)或[商业版](commercial/deploy-requirements.md)了。
+接下来就可以安装 DCE [商业版](commercial/deploy-requirements.md)了。
