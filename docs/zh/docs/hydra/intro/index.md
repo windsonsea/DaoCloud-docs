@@ -215,4 +215,3 @@ flowchart LR
 [下载中心](https://docs.daocloud.io/download/){ .md-button }
 [了解 Token 工厂效能平台](https://docs.daocloud.io/tf/){ .md-button }
 [了解 d.run AI 操作系统](https://docs.daocloud.io/drun/){ .md-button }
-[查阅《大模型服务平台》用户手册](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/hydra.pdf){ .md-button }

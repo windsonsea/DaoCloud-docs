@@ -10,8 +10,6 @@ showing the GPU compute resources and supporting services connected by the opera
 deployment environment. Users can browse, filter, and select suitable resource types and
 billing methods to create container instances based on their actual needs.
 
-[View or Download the Compute Cloud User Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/zestu.pdf){ .md-button }
-
 Billing methods and prices below are configured by the operator of your deployment environment. Examples are for reference only.
 
 - Pay-as-you-go: Cost = Duration * Unit Price

@@ -308,7 +308,6 @@ DaoCloud Enterprise (DCE) 以 K8s 作为开发底座，提供了高度可扩展�
   </a>
 </div>
 
-[申请社区免费体验](./license0.md){ .md-button }
 [最佳实践](./bphome.md){ .md-button }
 [常见问题](./faq.md){ .md-button }
 [查阅 DaoCloud Enterprise 彩页](https://harbor-test2.cn-sh2.ufileos.com/docs/download/dce.pdf){ .md-button }

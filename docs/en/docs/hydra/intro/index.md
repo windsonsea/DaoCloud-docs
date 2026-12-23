@@ -9,8 +9,6 @@ LLM Studio (Hydra) is a comprehensive AI model service management platform built
 
 By offering end-to-end lifecycle services—from model deployment to operational management—the platform helps enterprises and developers efficiently integrate large model capabilities, accelerating digital transformation and intelligent innovation.
 
-[Read or Download the LLM Studio User Manual](https://harbor-test2.cn-sh2.ufileos.com/docs/download/docs/hydra.pdf){ .md-button }
-
 ![LLM Studio architecture](images/hydra-arch.svg)
 
 ## Key Capabilities

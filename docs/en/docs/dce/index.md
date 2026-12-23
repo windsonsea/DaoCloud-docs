@@ -308,7 +308,6 @@ With DCE's cloud native DNA, enterprises can fully leverage the advantages of bo
   </a>
 </div>
 
-[Apply for Free Trial](./license0.md){ .md-button }
 [Best Practices](./bphome.md){ .md-button }
 [FAQs](./faq.md){ .md-button }
 [Read DaoCloud Enterprise Brochure](https://harbor-test2.cn-sh2.ufileos.com/docs/download/dce.pdf){ .md-button }
