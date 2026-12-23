@@ -115,6 +115,8 @@ plugins:
         "dce/what-is-dce.md": "dce/index.md"
         "zh/dce/index.md": "dce/index.md"
         "zh/install/install-dce.md": "install/commercial/start-install.md"
+        "trial/index.md": "dce/license0.md"
+        "videos/install.md": "install/index.md"
         "dce/what.md": "dce/index.md"
         "insight/user-guide/quickstart/jvm-monitor/otel-java-agent.md": "insight/quickstart/otel/java/jvm-monitor/otel-java-agent.md"
         "insight/user-guide/quickstart/otel/otel.md": "insight/quickstart/otel/otel.md"

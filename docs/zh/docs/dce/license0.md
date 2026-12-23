@@ -16,6 +16,16 @@ ESN 是集群系统独有的设备编码。具体获取方式为：打开 DCE，
 
 ![esn](https://docs.daocloud.io/daocloud-docs-images/docs/zh/docs/dce/images/license02.png)
 
+## 激活许可证
+
+已持有许可证密钥的既有用户，获取设备 ESN 后可按以下步骤独立激活，无需走续期流程：
+
+1. 打开 [换取离线授权码](https://license.daocloud.io/dce5-license)，输入许可证密钥与设备 ESN，点击 __获取离线授权码__ 。
+
+    ![offline-auth-code](https://docs.daocloud.io/daocloud-docs-images/docs/images/license03.png)
+
+2. 复制并粘贴上一步换取的离线授权码，点击 __立即激活__ 。
+
 ## 许可证续期
 
 如果您的许可证因某些原因到期了，可参考以下步骤续期。

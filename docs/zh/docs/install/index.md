@@ -107,7 +107,7 @@ click other "os-install/otherlinux/"
 
 </div>
 
-升级子模块后，可能需要[重新灌入 License 并激活](../dce/license0.md)。
+升级子模块后，如需调整授权，请联系 DaoCloud 授权团队：电邮 info@daocloud.io 或致电 400 002 6898。
 
 ## 联系我们
 
