@@ -1,8 +1,3 @@
----
-hide:
-  - navigation
----
-
 # DaoCloud 产品支持政策
 
 [阅读和下载 PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/support.pdf){ .md-button }
@@ -124,7 +119,7 @@ S360（Success 360，客户成功 360 服务）由 DaoCloud 为客户提供专�
 
 服务支持的大致流程如图所示：
 
-![服务流程](./images/flow.png)
+![服务流程](../dce/images/flow.png)
 
 ### 覆盖时间
 
@@ -385,7 +380,7 @@ DaoCloud 需要远程连接到客户的系统，以提供所有能够远程交�
 如果客户拒绝安装，或者在任何时候不允许 DaoCloud 通过专用网络连接来充分利用远程连接，则与支持相关的 SLA 将无效，DaoCloud
 将无法提供提供任何能够远程交付的可选附加支持和服务。
 
-对于集成的 DaoCloud 平台，如果客户不允许通过 DaoCloud 专用网络远程连接来交付支持服务，
+对于集成的 DaoCloud 产品，如果客户不允许通过 DaoCloud 专用网络远程连接来交付支持服务，
 则除年度支持服务费用外，客户将需要支付与现场服务交付相关的额外费用。
 
 除了远程连接之外，如果 DaoCloud 支持服务工具套件未完全启用，则无法提供 DaoCloud 支持的全部功能以及具有最高级别安全性和自动化级别的适用服务，
