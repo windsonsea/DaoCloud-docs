@@ -119,7 +119,7 @@ S360（Success 360，客户成功 360 服务）由 DaoCloud 为客户提供专�
 
 服务支持的大致流程如图所示：
 
-![服务流程](../dce/images/flow.png)
+![服务流程](images/flow.png)
 
 ### 覆盖时间
 

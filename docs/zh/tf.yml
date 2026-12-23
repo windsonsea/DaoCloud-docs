@@ -11,7 +11,6 @@ nav:
                   - v1.47.0-20261130 发布: tf/tf-rn/20261130.md
                   - v0.46.0-20261031 发布: tf/tf-rn/20261031.md
                   - v0.45.0-20260930 发布: tf/tf-rn/20260930.md
-              - DaoCloud 产品支持政策: tf/intro/support.md
           - 快速入门:
               - 索引: tf/quickstart/index.md
               - 安装部署: tf/quickstart/deploy-platform.md
@@ -36,6 +35,14 @@ nav:
                   - 升级组件模块: tf/install/upgrade.md
                   - 升级注意事项: tf/install/upgrade-notes.md
               - Release Notes: tf/install/release-notes.md
+          - 产品服务协议:
+              - 索引: tf/policy/index.md
+              - DaoCloud 产品服务协议: tf/policy/sla.md
+              - DaoCloud 产品隐私政策: tf/policy/privacy.md
+              - DaoCloud 产品安全白皮书: tf/policy/security.md
+              - DaoCloud 产品收集个人信息清单: tf/policy/collect-info.md
+              - DaoCloud 产品个人信息共享、SDK 清单: tf/policy/share.md
+              - 产品支持政策: tf/policy/support.md
       - 云原生 AI:
           - 大模型服务平台:
               - 介绍:
@@ -875,4 +882,3 @@ nav:
                       - 定制导航栏: tf/ghippo/best-practice/menu/navigator.md
                       - 基于权限显示/隐藏导航栏菜单: tf/ghippo/best-practice/menu/menu-display-or-hiding.md
                   - 系统消息: tf/ghippo/best-practice/system-message.md
-
