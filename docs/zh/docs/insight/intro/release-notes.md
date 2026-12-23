@@ -410,7 +410,7 @@
 #### Insight Agent
 
 - **修复** Pod JVM 指标面板无数据的问题
-- **修复** 社区版安装 Insight Agent 时部分参数非必填的问题
+- **修复** 安装 Insight Agent 时部分参数非必填的问题
 
 ## 2024-06-30
 

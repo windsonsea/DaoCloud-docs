@@ -194,7 +194,6 @@ Global Flags:
 
     如果你在使用 `-m ./offline/sample/manifest.yaml` 运行命令时报错，可以尝试执行以下替换操作：
 
-    - 对于 DCE 社区版，替换为 `-m ./offline/sample/manifest-community.yaml`  
-    - 对于 DCE 商业版，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
+    - 对于 DCE，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
     - 对于 d.run Token 工厂，替换为 `-m ./offline/sample/manifest-cloud-tokfact.yaml`
     - 对于 d.run AI 操作系统，替换为 `-m ./offline/sample/manifest-cloud.yaml`

@@ -76,8 +76,7 @@
 
         如果你在使用 `-m ./offline/sample/manifest.yaml` 运行命令时报错，可以尝试执行以下替换操作：
 
-        - 对于 DCE 社区版，替换为 `-m ./offline/sample/manifest-community.yaml`  
-        - 对于 DCE 商业版，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
+        对于 DCE，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
 
 6. 安装完成后，命令行会提示安装成功。恭喜您！:smile: 现在可以通过屏幕提示的 URL 使用默认的账户和密码（admin/changeme）探索全新的 DCE 啦！
 

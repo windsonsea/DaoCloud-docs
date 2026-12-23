@@ -128,7 +128,7 @@ DCE 5.0 由 `dce5-installer` 部署，安装器本身只依赖 Linux 内核、�
 - [部署架构](../commercial/deploy-arch.md)：确认本次部署采用哪种模式
 - [部署要求](../commercial/deploy-requirements.md)：硬件、网络、端口与内核的完整要求
 - [前置检查](../commercial/prepare.md)：机器资源与部署前检查
-- [安装简介](../index.md)：社区版与商业版各自的安装流程
+- [安装简介](../index.md)：安装流程
 - [在非主流操作系统上创建集群](../../kpanda/best-practice/use-otherlinux-create-custer.md)：集群侧对非清单发行版的处理方式
 
 [下载中心](https://docs.daocloud.io/download/){ .md-button }

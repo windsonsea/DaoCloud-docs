@@ -1,8 +1,8 @@
 # 标准版升级到白金版
 
-DCE 支持多种版本，除社区版以外的其他版本均为商业版，本文演示如何从标准版升级到白金版。
+DCE 支持多种版本，本文演示如何从标准版升级到白金版。
 
-![模块图](https://docs.daocloud.io/daocloud-docs-images/docs/images/dce-modules04.png)
+![模块图](./images/dce-modules04.png)
 
 ## 前提条件
 

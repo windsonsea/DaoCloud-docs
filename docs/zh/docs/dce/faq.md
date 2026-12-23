@@ -365,37 +365,6 @@
 
         此时 `router` 正常运行，安装流程恢复正常。
 
-### 社区版安装问题
-
-??? "在 kind 集群重装产品时 Redis 卡住"
-
-    问题：Redis Pod 出现了 0/4 running 很久的情况，提示：`primary ClusterIP can not unset`
-
-    1. 在 `mcamel-system` 命名空间下删除 rfs-mcamel-common-redis
-
-        ```shell
-        kubectl delete svc rfs-mcamel-common-redis -n mcamel-system
-        ```
-
-    1. 然后重新执行安装命令
-
-??? "社区版安装 fluent-bit 失败"
-
-    报错：
-
-    ```text
-    DaemonSet is not ready: insight-system/insight-agent-fluent-bit. 0 out of 2 expected pods are ready
-    ```
-
-    排查 Pod 日志是否出现下述关键信息：
-
-    ```text
-    [warn] [net] getaddrinfo(host='mcamel-common-es-cluster-masters-es-http.mcamel-system.svc.cluster.local',errt11):Could not contact DNS servers
-    ```
-
-    出现上述问题是一个 fluent-bit 的 bug，可以参考 aws/aws-for-fluent-bit 的一个 Issue：
-    [Seeing `Timeout while contacting DNS servers` with latest v2.19.1](https://github.com/aws/aws-for-fluent-bit/issues/233)
-
 ## 应用工作台
 
 更多问题请参阅 [应用工作台](../amamba/intro/index.md)。

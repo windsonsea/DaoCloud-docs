@@ -86,8 +86,7 @@
 
         如果你在使用 `-m ./offline/sample/manifest.yaml` 运行命令时报错，可以尝试执行以下替换操作：
 
-        - 对于 DCE 社区版，替换为 `-m ./offline/sample/manifest-community.yaml`  
-        - 对于 DCE 商业版，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
+        对于 DCE，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
 
 1. 安装完成后，查看验证当前集群及控制面节点是否部署了 etcd？
 

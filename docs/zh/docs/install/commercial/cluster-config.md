@@ -511,19 +511,3 @@ spec:
 # 扩展离线简化版
 ./dce5-installer generate-config --master=3 --worker=3 --access-type=external
 ```
-
-### 对于 DCE 社区版
-
-``` bash
-# 官方在线
-./dce5-installer generate-config --install-mode=install-app --access-type=official-service
-
-# 官方在线简化版
-./dce5-installer generate-config --install-mode=install-app
-
-# 内建离线
-./dce5-installer generate-config --install-mode=install-app --access-type=builtin
-
-# 扩展离线
-./dce5-installer generate-config --install-mode=install-app --access-type=external
-```

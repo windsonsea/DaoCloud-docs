@@ -37,14 +37,14 @@ DCE 商业版在容器管理、全局管理、可观测性等基础模块之上�
   </tbody>
 </table>
 
-## 商业版安装流程
+## 安装流程
 
-DCE 商业版的安装流程如下图：
+DCE 的安装流程如下图：
 
 ```mermaid
 flowchart TB
 
-    start([fa:fa-user DCE 商业版<br>安装流程]) -.- arch[了解部署架构]
+    start([fa:fa-user DCE<br>安装流程]) -.- arch[了解部署架构]
     arch --> deploy[查阅部署要求]
     deploy --> prepare[准备工作]
     prepare --> download[下载离线包]
