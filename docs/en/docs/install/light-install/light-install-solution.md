@@ -1,6 +1,6 @@
 # Lightweight Deployment Trimming Plan Verification
 
-Considering that in some scenarios, especially in the military industry, cloud software deployment faces stringent resource constraints, this document introduces a lightweight trimming and verification plan, aiming to meet customers' requirements for lightweight deployment.
+Considering that in some scenarios, cloud software deployment faces stringent resource constraints, this document introduces a lightweight trimming and verification plan, aiming to meet customers' requirements for lightweight deployment.
 
 This trimming plan is verified step by step through four phases, detailed as follows:
 
