@@ -132,7 +132,7 @@ For details of the personal information we collect and use, please refer to the 
 1. We will take reasonable and feasible security measures in accordance with applicable law to protect your personal information and reduce the risk of unauthorized access, public disclosure, use, modification, damage, or loss. For example:
 
     - Our network services adopt encryption technologies such as Transport Layer Security (TLS) and Secure Sockets Layer (SSL), providing browsing services through https and other means to protect user data during transmission;
-    - We adopt privacy protection technologies such as de-identification and anonymization to encrypt and store user personal information, reducing the risk of personal information leakage;
+    - We apply privacy protection technologies such as de-identification and anonymization to personal information, and encrypt personal information at rest, reducing the risk of personal information leakage;
     - We adopt multiple protection mechanisms, such as dynamic key management, to protect data and systems from unauthorized access and malicious attacks;
     - Shanghai DaoCloud Technology Co., Ltd. has passed ISO/IEC 27001:2022 Information Security Management System certification, with the certification scope subject to the valid certificate;
     - We have established dedicated data security management systems and processes to manage and standardize the storage and use of personal information, such as data classification and grading systems, access permission management systems, data security management specifications, and security incident emergency response plans;

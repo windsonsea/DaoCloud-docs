@@ -268,31 +268,31 @@ You shall bear all resulting responsibilities and consequences. If our losses re
 
 10.2 Unless otherwise agreed in this Agreement or between you and the charging party, if the relevant services are directly provided by us and you are unable to use the services normally for a continuous period of 72 hours due to reasons attributable to us, you have the right to request termination of the relevant part of the services and apply for a refund in accordance with the charging rules; if the services are provided by a deployment environment operator or a third party, the relevant liability and refund are governed by your agreement with that party.
 
-10.3 Unless otherwise agreed by both parties, neither party shall be liable for any indirect, consequential, punitive, incidental, or special damages, including but not limited to loss of profits, loss of opportunities, or loss of reputation/goodwill, regardless of the legal theory under which such damages are claimed or whether a party was aware or should have been aware of the possibility of such damages.
+**10.3 Unless otherwise agreed by both parties, neither party shall be liable for any indirect, consequential, punitive, incidental, or special damages, including but not limited to loss of profits, loss of opportunities, or loss of reputation/goodwill, regardless of the legal theory under which such damages are claimed or whether a party was aware or should have been aware of the possibility of such damages.**
 
-10.4 To the extent permitted by applicable law, our total liability for damages or compensation under this Agreement shall not exceed the total amount of service fees you have paid to the charging party and actually consumed for using this service in the past three (3) months (if we are the charging party, fees paid to us).
+**10.4 To the extent permitted by applicable law, our total liability for damages or compensation under this Agreement shall not exceed the total amount of service fees you have paid to the charging party and actually consumed for using this service in the past three (3) months (if we are the charging party, fees paid to us).**
 
 [Back to Agreement List](./index.md){ .md-button }
 
 ## 11 Limitation of Liability
 
-11.1 Except as expressly provided in this Agreement, and to the maximum extent permitted by applicable law, we make no warranties, express or implied, including but not limited to merchantability, suitability, reliability, accuracy, completeness, timeliness, security, or virus-free nature of the products or services.
+**11.1 Except as expressly provided in this Agreement, and to the maximum extent permitted by applicable law, we make no warranties, express or implied, including but not limited to merchantability, suitability, reliability, accuracy, completeness, timeliness, security, or virus-free nature of the products or services.**
 
-11.2 Due to the special nature of computers and the internet, as well as technical bottlenecks and limitations of current technology, this service is provided “as is” and “with existing functions,” and we do not guarantee or assume responsibility for the following:
+**11.2 Due to the special nature of computers and the internet, as well as technical bottlenecks and limitations of current technology, this service is provided “as is” and “with existing functions,” and we do not guarantee or assume responsibility for the following:**
 
-- That the service will be continuously stable, uninterrupted, or free from any faults, defects, or errors. We particularly remind you that during the testing period of new features, service instability may occur. Unless otherwise required by law, we do not guarantee the stability of services or functions during the test phase;
-- That all defects can be corrected under the current technical level;
-- That the service fully meets user requirements or serves a specific purpose;
-- When the service includes content from third-party plugins or websites, we do not guarantee the authenticity, legality, security, effectiveness, or stability of any content obtained through such means, and we assume no responsibility for such content.
+- **That the service will be continuously stable, uninterrupted, or free from any faults, defects, or errors. We particularly remind you that during the testing period of new features, service instability may occur. Unless otherwise required by law, we do not guarantee the stability of services or functions during the test phase;**
+- **That all defects can be corrected under the current technical level;**
+- **That the service fully meets user requirements or serves a specific purpose;**
+- **When the service includes content from third-party plugins or websites, we do not guarantee the authenticity, legality, security, effectiveness, or stability of any content obtained through such means, and we assume no responsibility for such content.**
 
-11.3 We are committed to providing secure, stable, and continuous services and will make reasonable commercial efforts to ensure your normal use. However, we shall not be liable for problems caused by force majeure, third parties, or your own behavior, including but not limited to:
+**11.3 We are committed to providing secure, stable, and continuous services and will make reasonable commercial efforts to ensure your normal use. However, we shall not be liable for problems caused by force majeure, third parties, or your own behavior, including but not limited to:**
 
-- Service interruption or degradation caused by basic service providers, such as telecommunications infrastructure adjustments, damage to telecommunications/power lines, or maintenance of telecom/power resources;
-- Cybersecurity incidents resulting in service interruptions or degradation, such as computer viruses, malware, or hacker attacks;
-- Internet congestion that causes slow access speeds;
-- Service interruption or degradation caused by third-party service failures, such as access issues with NPM repositories, service outages, missing functionality that leads to interrupted training, data loss, model damage, or unexpected deviations in results;
-- Service interruption or degradation caused by user errors, geographical restrictions, hardware, software, system, or communication line failures. In such cases, users are obliged to resolve the issues promptly and avoid any impact on us;
-- Other non-attributable causes such as force majeure that result in service interruptions, delays, or degradation.
+- **Service interruption or degradation caused by basic service providers, such as telecommunications infrastructure adjustments, damage to telecommunications/power lines, or maintenance of telecom/power resources;**
+- **Cybersecurity incidents resulting in service interruptions or degradation, such as computer viruses, malware, or hacker attacks;**
+- **Internet congestion that causes slow access speeds;**
+- **Service interruption or degradation caused by third-party service failures, such as access issues with NPM repositories, service outages, missing functionality that leads to interrupted training, data loss, model damage, or unexpected deviations in results;**
+- **Service interruption or degradation caused by user errors, geographical restrictions, hardware, software, system, or communication line failures. In such cases, users are obliged to resolve the issues promptly and avoid any impact on us;**
+- **Other non-attributable causes such as force majeure that result in service interruptions, delays, or degradation.**
 
 ## 12 Suspension, Modification, and Termination of Services
 
