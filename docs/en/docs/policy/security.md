@@ -40,17 +40,17 @@ DaoCloud Product provides zero-trust security architecture capabilities to enhan
 
 - **East-West Traffic Security**: Supports mTLS (mutual TLS) through Istio Service Mesh to encrypt communication between microservices, and provides traffic control, authentication, and authorization as configured.
 - **North-South Traffic Security**: A Web Application Firewall (WAF) can be deployed to filter malicious traffic and help reduce the risk of common attacks such as SQL injection and XSS.
-- **DDoS Protection**: Kubernetes Ingress and the connected CDN or protection service can be used for traffic cleaning to detect and mitigate Distributed Denial of Service (DDoS) attacks as configured.
+- **DDoS Protection**: Kubernetes Ingress provides routing only and does not itself provide DDoS detection or traffic scrubbing. If such protection is required, the deployer must configure a CDN or dedicated protection service with these capabilities for traffic cleaning and DDoS detection and mitigation.
 - **Firewall Policies**: Kubernetes Network Policy rules can be used to restrict access between Pods based on the principle of least privilege (must be configured and enabled in the cluster).
 
 ## Container and Compute Security
 
 DaoCloud Product provides multiple security mechanisms at the container level to enhance compute security (depending on deployment and configuration):
 
-- **Image Security**: Trivy can be used to scan container images for vulnerabilities and fix known vulnerabilities according to the deployer's security process; the scanning scope and requirements depend on the deployment configuration.
+- **Image Security**: Trivy can be used to scan container images for vulnerabilities. Whether scanning is enabled (for example, through registry scan plugins), the scanning scope, and remediation of known vulnerabilities are the responsibility of the deployer and depend on the deployment configuration and the deployer's security process.
 - **Pod Security Configuration**: Pod security contexts and admission controls can be used to restrict privileged containers and avoid running services as root; the relevant policies must be configured and enabled in the cluster to reduce the risk of attack.
 - **Sandbox Runtime**: gVisor and Kata Containers are supported to add an additional layer of security between containers and hosts.
-- **Real-time Threat Detection**: Falco can be used to monitor container runtime behavior and detect abnormal access, malicious processes, and suspicious network traffic according to rules (subject to deployment and configuration).
+- **Real-time Threat Detection**: Falco requires separate deployment and configuration by the operator; once deployed, it can be used to monitor container runtime behavior and detect abnormal access, malicious processes, and suspicious network traffic according to rules.
 
 ## Large Model Security
 

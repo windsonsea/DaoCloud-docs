@@ -178,8 +178,9 @@ When using model-related features through DaoCloud Product or model services con
 - You must establish and improve a mechanism for identifying illegal and harmful information and take measures to prevent, stop, or rectify any illegal or harmful content.
 - You must ensure that content related to public opinion or social mobilization undergoes security assessment and algorithm filing and changes according to national regulations.
 - You must establish a convenient complaint and reporting mechanism, publicly disclose processing procedures and timelines, and handle user complaints and feedback in a timely manner.
+- Unless you have obtained the corresponding qualifications and completed the relevant compliance procedures, you may not rely solely on this Service to provide professional medical, legal, or financial consulting services or other services that require administrative licensing or professional qualifications in accordance with law.
 
-4.3.2 Unless otherwise provided by applicable law, you may not disclose, directly or indirectly, expressly or implicitly, to any third party the relationship between generated content and our services, including but not limited to disclosing that the content was generated through this service. To the extent permitted by applicable law, we are not liable for any damages resulting from this disclosure by you or your users.
+4.3.2 Unless otherwise provided by applicable law, without our prior consent, you may not disclose, directly or indirectly, expressly or implicitly, to any third party the relationship between generated content and our services, including but not limited to disclosing that the content was generated through this service. To the extent permitted by applicable law, we are not liable for any damages resulting from this disclosure by you or your users.
 
 ## 5. Input/Generated Content
 
