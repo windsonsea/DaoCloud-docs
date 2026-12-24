@@ -106,7 +106,7 @@
 
 ![dce01](../images/dce01.png)
 
-1. 安装流程请参考[离线安装 DCE 商业版](../commercial/start-install.md)
+1. 安装流程请参考[离线安装 DCE](../commercial/start-install.md)
 
 1. 定义好的 clusterConfig 文件参考：
 

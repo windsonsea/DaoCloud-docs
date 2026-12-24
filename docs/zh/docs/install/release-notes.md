@@ -901,8 +901,8 @@
 - **新增** clusterConfig 的语法从 v1alpha1 升级为 v1alpha2，语法有不兼容变更，可以查看文档
 - **新增** 不再在全局服务集群上安装永久 Harbor 和永久 MinIO
 - **新增** 火种节点需要永久存在，用户安装 minio、chart museum、registry
-- **新增** 商业版新增安装 contour 作为 默认的 ingress-controller
-- **新增** 商业版新增安装 cert-manager
+- **新增** 安装 contour 作为默认的 ingress-controller
+- **新增** 安装 cert-manager
 - **新增** 支持私钥模式的集群部署
 - **新增** 支持外置镜像仓库进行部署
 
@@ -910,7 +910,7 @@
 
 - **优化** 离线包不再包括操作系统的 ISO，需要单独下载，在纯离线的情况下，需要在
   clusterConfig 文件中定义 ISO 的绝对路径
-- **优化** 商业版使用 Contour 作为默认的 ingress-controller
+- **优化** 使用 Contour 作为默认的 ingress-controller
 - **优化** MinIO 支持使用 VIP
 - **优化** coredns 自动注入仓库 VIP 解析
 - **优化** 离线包制作流程，加速打包 Docker 镜像
@@ -956,7 +956,7 @@
 #### 优化
 
 - **优化** 永久 harbor 使用 operator 创建，开启 HTTPS，并使用 Postgressql operator
-- **优化** 商业版使用 Contour 作为默认的 ingress-controller
+- **优化** 使用 Contour 作为默认的 ingress-controller
 - **优化** MinIO 支持使用 VIP
 - **优化** coredns 自动注入仓库 VIP 解析
 - **优化** 离线包制作流程，加速打包 Docker 镜像

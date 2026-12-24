@@ -9,7 +9,7 @@
 
 ## 前提条件
 
-你已经部署好一个 DCE 全模式，并且火种节点还存活。具体部署，请参考文档[离线安装 DCE 商业版](../../install/commercial/start-install.md)。
+你已经部署好一个 DCE 全模式，并且火种节点还存活。具体部署，请参考文档[离线安装 DCE](../../install/commercial/start-install.md)。
 
 ## 下载并导入 RedHat 相关离线包
 

@@ -13,7 +13,7 @@
 
 ## 前提条件
 
-- 您需要有一个安装了对应产品的集群环境，参阅[离线化部署商业版](commercial/start-install.md)
+- 您需要有一个安装了对应产品的集群环境，参阅[离线部署 DCE](commercial/start-install.md)
 - 请确保您的火种机器还存活
 - 请确认您想要升级的版本，参阅[版本发布说明](release-notes.md)
 

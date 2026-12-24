@@ -1,40 +1,7 @@
 # 安装简介
 
-DCE 商业版在容器管理、全局管理、可观测性等基础模块之上，可按需增加服务网格、微服务引擎、多云编排、数据服务中间件、镜像仓库、云边协同、容器化虚拟机等模块，
+DaoCloud Enterprise (DCE) 在容器管理、全局管理、可观测性等基础模块之上，可按需增加服务网格、微服务引擎、多云编排、数据服务中间件、镜像仓库、云边协同、容器化虚拟机等模块，
 功能更全面，更能适应各类生产环境需求。
-<table>
-  <thead>
-    <tr>
-      <th>版本</th>
-      <th>包含的模块</th>
-      <th>描述</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>商业版</td>
-      <td><p>包含模块：</p>
-        <ul>
-          <li><a href="../amamba/intro/"><span style="white-space: nowrap;">应用工作台</span></a></li>
-          <li><a href="../kairship/intro/">多云编排</a></li>
-          <li><a href="../skoala/intro/"><span style="white-space: nowrap;">微服务引擎</span></a></li>
-          <li><a href="../mspider/intro/">服务网格</a></li>
-          <li><a href="../middleware/"><span style="white-space: nowrap;">精选中间件</span></a></li>
-          <li><a href="../kangaroo/intro/">镜像仓库</a></li>
-          <li><a href="../kant/intro/">云边协同</a></li>
-          <li><a href="../virtnest/intro/">虚拟机</a></li>
-          <li><a href="../topohub/intro/">设备管理</a></li>
-          <li><a href="../network/intro/">云原生网络</a></li>
-          <li><a href="../storage/hwameistor/intro/">云原生存储</a></li>
-        </ul>
-      </td>
-      <td>
-        联系我们授权：电邮 info@daocloud.io 或致电 400 002 6898，各个模块可按需自由组合，
-        可随时<a href="https://docs.daocloud.io/download/#_3">下载子模块的离线包</a>
-      </td>
-    </tr>
-  </tbody>
-</table>
 
 ## 安装流程
 
@@ -112,7 +79,7 @@ click other "os-install/otherlinux/"
 
 DCE 的安装流程可能会有变更。请收藏此页，关注更新动态，更多操作文档也在制作之中。
 
-- 若有任何安装或使用问题，请[提出反馈](https://github.com/DaoCloud/DaoCloud-docs/issues)。
+若有任何安装或使用问题，请[提出反馈](https://github.com/DaoCloud/DaoCloud-docs/issues)。
 
 [下载中心](https://docs.daocloud.io/download/){ .md-button }
 [了解 Token 工厂效能平台](https://docs.daocloud.io/tf/){ .md-button }

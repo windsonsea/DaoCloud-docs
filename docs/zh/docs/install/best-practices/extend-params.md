@@ -29,7 +29,7 @@ DCE 部署集群依赖了开源软件 Kubespray，所以基本上 Kubespray 支�
 
 ## 安装全局服务集群时配置可扩展参数
 
-参考[离线安装 DCE 商业版第二步](../commercial/start-install.md/#2-clusterconfigyaml)。
+参考[离线安装 DCE 第二步](../commercial/start-install.md/#2-clusterconfigyaml)。
 
 在 [ClusterConfig.yml](../commercial/cluster-config.md) 配置文件中，更新 kubeanConfig 参数信息，如下：
 

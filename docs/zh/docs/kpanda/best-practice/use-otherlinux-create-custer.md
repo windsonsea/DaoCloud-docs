@@ -11,7 +11,7 @@
 
 ## 前提条件
 
-- 已经部署好一个 DCE 全模式，部署参考文档[离线安装 DCE 商业版](../../install/commercial/start-install.md)
+- 已经部署好一个 DCE 全模式，部署参考文档[离线安装 DCE](../../install/commercial/start-install.md)
 - 至少拥有一台可以联网的同架构同版本的节点。
 
 ## 在线节点构建离线包

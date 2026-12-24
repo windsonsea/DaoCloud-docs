@@ -58,7 +58,7 @@ nav:
           - 安装 DCE:
               - 安装简介: install/index.md
               - 安装依赖项: install/install-tools.md
-              - 安装商业版:
+              - 离线安装:
                   - 安装介绍:
                       - 部署架构: install/commercial/deploy-arch.md
                       - 编辑配置文件:
