@@ -1,7 +1,5 @@
 # DaoCloud Product Support Policy
 
-[View or Download the Support Policy PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/support.pdf){ .md-button }
-
 Unless otherwise specified, the policies described herein apply to the maintenance and support of DaoCloud Enterprise (DCE) software and its included modules.
 
 "Customer" refers to an entity that has ordered product maintenance and support services from DaoCloud.
@@ -34,7 +32,7 @@ Technical support classifies issues using the following definitions, and provide
 | 4 | Operational Issues | The system is unaffected and requires no special handling, mainly involving guiding customers on system use or configuration according to relevant processes. |
 | 5 | Optimization Suggestion | Customer suggestions for product autoscaling or future modifications that do not affect the quality, functionality, or performance of the software or system. |
 
-When an incident is classified as Level 1 or Level 2, the customer needs to allow DaoCloud immediate and secure remote access to the affected product, or arrange for a DaoCloud service representative to be dispatched to the customer site. If remote access is delayed or the site is inaccessible, problem resolution will be affected and may be delayed.
+When an incident is classified as Level 1 or Level 2, the customer shall, within the scope of its prior authorization, cooperatively allow DaoCloud to remotely access the affected product in a secure manner agreed by both parties, or may arrange for a DaoCloud service representative to be dispatched to the customer site. If remote access is delayed or the site is inaccessible, problem resolution will be affected and may be delayed.
 
 Customers have the right to propose suggestions for DaoCloud products, which will be defined as Level 5 incidents. DaoCloud will fully analyze these suggestions based on product planning, community technology evolution, and customer usage scenarios, and respond whether the suggestion is accepted.
 
@@ -64,7 +62,7 @@ DaoCloud offers the following types of support services:
 
     - **Planning Phase**: Based on the customer's actual environment, design and plan the overall delivery and deployment of the product, set overall goals, and advance in stages. Delivery content includes deployment architecture diagrams, overall environment requirements for deployment, and specific resource planning schemes including IP planning, operating system configuration, external dependency sorting, machine resource planning, network card planning, etc., required for development, testing, and production environments.
 
-    - **Implementation Phase**: Deploy according to the plan, assist the customer in preparing the environment required for the deployment phase, and carry out proper deployment work, helping the customer with tenant authorization planning. Delivery content includes proper account and password information, product user manuals, and authorization planning operation manuals.
+    - **Implementation Phase**: Deploy according to the plan, assist the customer in preparing the environment required for the deployment phase, and carry out proper deployment work, helping the customer with tenant authorization planning. Delivery content includes the relevant initial account information, the requirement to change passwords upon first login, product user manuals, and authorization planning operation manuals.
 
     - **Product Training Services**: Based on customer needs, develop training plans and organize product training to help relevant departments gain a deeper understanding of the product. Delivery content includes expert Q&A, training PPTs, and training videos.
 
@@ -106,7 +104,7 @@ The general process of service support is illustrated in the following diagram:
 
 Coverage time refers to the time calculated based on the local time where the customer's system is located. If the service cannot be completed within the coverage time on the day of the request, it will continue during the next coverage period.
 
-If the customer does not directly contact a DaoCloud service representative, the relevant personnel will call back the customer within the designated response time. When a customer reports an incident, the service representative will respond to the query and ensure the incident is resolved.
+If the customer does not directly contact a DaoCloud service representative, the relevant personnel will call back the customer within the designated response time. When a customer reports an incident, the service representative will respond to the query and follow up in accordance with the applicable support process.
 
 Remote response time is measured as the interval between the customer's initial contact (via electronic receipt of the incident or phone call) with DaoCloud and the first contact (via electronic receipt of the incident or phone call) with a DaoCloud representative within the agreed remote coverage time.
 
@@ -278,21 +276,21 @@ DaoCloud's support process includes reporting, notification, and resolution guid
 
 #### Communicating Incident Reporting Status
 
-All Level 1 incidents should be immediately reported to the on-duty supervisor and the designated DaoCloud customer service representative. The status of these issues will be provided to the customer hourly through conference calls and other means.
+Level 1 incidents should be reported promptly to the on-duty supervisor and the designated DaoCloud customer service representative in accordance with the support process, and the status of these issues will be provided to the customer in the manner and at the frequency agreed by both parties.
 For Level 2 and Level 3 incidents, customers can use DaoCloud product support and choose the appropriate "View Incident" option to check the status as needed.
 Customers can also request to automatically receive email updates regarding any incident.
 
 #### Reporting Downtime Beyond Approved Change Control Plan
 
-For change control on production systems that results in unplanned downtime, DaoCloud will immediately declare a Level 1 incident and fully address the issue until the system is fully operational again.
+For change control on production systems that results in unplanned downtime, DaoCloud will declare a Level 1 incident in accordance with its procedures and make reasonable commercial efforts to address the issue until the system is operational again or the parties agree on a follow-up plan.
 Once the system is restored, DaoCloud will review the incident with the customer to find ways to prevent the issue from recurring.
 
 ## Incident Management
 
-When a customer initiates a Level 1 incident, DaoCloud will make every effort to bring the customer's system to an operational state immediately. To effectively resolve a Level 1 incident,
-DaoCloud requires the customer to grant unrestricted access to the system immediately and ensure that appropriate customer staff are available to assist in resolving the issue. Otherwise, DaoCloud will reclassify the incident as a Level 2 incident.
+When a customer initiates a Level 1 incident, DaoCloud will make reasonable commercial efforts to assist the customer in bringing the system back to an operational state. To effectively resolve a Level 1 incident,
+To the extent permitted by applicable law and necessary to resolve the issue, DaoCloud requires the customer to grant necessary temporary access permissions and ensure that appropriate customer staff are available to assist; the access scope, method, personnel, and duration shall be agreed by both parties and follow least-privilege and operation-audit requirements. Otherwise, DaoCloud will reclassify the incident as a Level 2 incident.
 
-Once remote DaoCloud support personnel begin to support a Level 1 incident, they will work continuously and without interruption to resolve the problem;
+Once remote DaoCloud support personnel begin to support a Level 1 incident, they will continue to follow up within the agreed support hours;
 if deemed necessary, they will also dispatch DaoCloud on-site support personnel to assist in resolving the issue.
 For Level 2 or Level 3 incidents, DaoCloud reserves the right to interrupt the work of the customer service representative and may reassign the customer service representative to resolve the issue.
 
@@ -332,8 +330,8 @@ Customers are responsible for preparing (before delivering products to be used o
 
 #### Remote Connection
 
-DaoCloud requires remote access to the customer's system to deliver all remotely deliverable services. Customers must allow DaoCloud and its support partners access to their systems for remote connection and to use DaoCloud support tools for the following operations. Additionally, customers must provide the login credentials required for remote access upon DaoCloud's request.
-If the customer refuses to install or at any time does not allow DaoCloud to fully utilize the remote connection via a dedicated network, the support-related SLA will be void, and DaoCloud
+DaoCloud may need remote access to the customer's system to deliver remotely deliverable support services. Customers permit DaoCloud and its support partners, only within the scope of prior authorization and in a secure manner agreed by both parties, to access their systems and use DaoCloud support tools; customers may provide temporary access credentials as needed or use a customer-controlled remote access method, and shall follow least-privilege, approval, audit, and prompt credential revocation requirements.
+If the customer refuses to provide necessary remote access or does not allow the use of remote support via a dedicated network connection, the SLA related to remote support may not apply, and DaoCloud
 will be unable to provide any remotely deliverable optional additional support and services.
 
 For the integrated DaoCloud platform, if the customer does not allow support services to be delivered via DaoCloud's dedicated network remote connection,
@@ -375,8 +373,7 @@ Customers are responsible for accessing DaoCloud product support to check the st
 
 ### Monitoring Tools
 
-Customers must allow DaoCloud to install and run monitoring and diagnostic tools/agents. These tools are specifically used to collect and store detailed system data related to support,
-assist in problem resolution and change control implementation, analyze and report system usage, and detect faults and notify DaoCloud. System usage data does not contain customer data.
+With the customer's authorization and subject to its security requirements, customers shall allow DaoCloud to install and run monitoring and diagnostic tools/agents. These tools are used to collect and store necessary system data related to support within the agreed scope, to assist in problem resolution and change control implementation, analyze system usage, and detect faults and notify DaoCloud. The collection scope is subject to the agreement of both parties and the tool configuration; except where necessary for customer troubleshooting and authorized by the customer, customer business data is not proactively collected.
 
 ### DaoCloud Product Support
 
