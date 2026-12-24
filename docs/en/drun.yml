@@ -41,9 +41,8 @@ nav:
               - DaoCloud Product Service Agreement: drun/policy/sla.md
               - DaoCloud Product Privacy Policy: drun/policy/privacy.md
               - DaoCloud Product Security Whitepaper: drun/policy/security.md
-              - DaoCloud Product Personal Information Collection List: drun/policy/collect-info.md
-              - DaoCloud Product Personal Information Sharing and SDK List: drun/policy/share.md
-              - DaoCloud Product Support Policy: drun/policy/support.md
+              - Personal Information Collection List: drun/policy/collect-info.md
+              - Personal Information Sharing and SDK List: drun/policy/share.md
       - Cloud Native AI:
           - drun/ai-os/index.md
           - LLM Studio:

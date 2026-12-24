@@ -40,9 +40,8 @@ nav:
               - DaoCloud Product Service Agreement: tf/policy/sla.md
               - DaoCloud Product Privacy Policy: tf/policy/privacy.md
               - DaoCloud Product Security Whitepaper: tf/policy/security.md
-              - DaoCloud Product Personal Information Collection List: tf/policy/collect-info.md
-              - DaoCloud Product Personal Information Sharing and SDK List: tf/policy/share.md
-              - DaoCloud Product Support Policy: tf/policy/support.md
+              - Personal Information Collection List: tf/policy/collect-info.md
+              - Personal Information Sharing and SDK List: tf/policy/share.md
       - Cloud Native AI:
           - LLM Studio:
               - Intro:
