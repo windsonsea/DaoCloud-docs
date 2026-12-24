@@ -48,7 +48,6 @@ hide:
 
 <div class="tf-cta" markdown>
 
-[申请 DCE 社区免费体验](../dce/license0.md){ .md-button }
 [了解 d.run](../drun/index.md){ .md-button }
 [Token 工厂概览](../tf/index.md){ .md-button }
 

@@ -368,10 +368,6 @@
 - **修复** OpenEuler 22.03 SP3 火种节点 Pod 不断重启问题
 - **修复** 镜像列表中空行报错问题
 
-#### 已知问题
-
-- 基于 ARM 架构 kylinv10 操作系统下的 kind 集群为 v1.29.4 部署社区版时，会出现组件 `mcamel-common-mysql-cluster` 安装失败。
-
 ## 2024-05-30
 
 ### v0.18.0
@@ -498,7 +494,6 @@
 - **优化** 安装器通过调用 kubean 上游功能实现镜像多架构合并
 - **优化** 仅在离线模式下启用 localArtifactSet 配置
 - **优化** kubean 组件 k8s 老版本兼容支持
-- **优化** 社区版移除火种节点检测
 - **优化** LocalArtifactSet 仅在离线场景下使用
 
 #### 修复
@@ -541,7 +536,7 @@
 
 #### 优化
 
-- **优化** 在社区版使用 `-z` 最小化安装时，去除了全局管理、容器管理、可观测组件的 cpu/memory 资源申请和限制
+- **优化** 在使用 `-z` 最小化安装时，去除了全局管理、容器管理、可观测组件的 cpu/memory 资源申请和限制
 - **优化** 安装器 `-m` 参数检查，在使用 `-m` 参数但且并未指定 manifest 文件时报错并退出安装
 - **优化** 升级功能的日志显示
 - **优化** 新适配了 kubean 中的 containerd 相关参数
@@ -768,7 +763,7 @@
 
 #### 修复
 
-- **修复** 二进制输出社区版 manifest 有误
+- **修复** 二进制输出 manifest 有误
 
 ## 2023-4-30
 
@@ -848,7 +843,7 @@
 - **新增** CLI 支持生成 clusterConfig 模板
 - **新增** all in one 模式默认启动最小化安装模式
 - **新增** Gproduct 组件中新增了 Kcollie 组件
-- **新增** 支持社区版将镜像同步到外部仓库
+- **新增** 支持将镜像同步到外部仓库
 
 #### 优化
 
@@ -856,7 +851,7 @@
 - **优化** 火种节点 inotify 参数
 - **优化** 全模式在线安装体验
 - **优化** clusterConfig 结构和配置
-- **优化** 社区版允许不检查 clusterConfig 格式以及参数
+- **优化** 某些版本允许不检查 clusterConfig 格式以及参数
 - **优化** 安装器执行调度器日志输出
 
 #### 修复
@@ -906,8 +901,8 @@
 - **新增** clusterConfig 的语法从 v1alpha1 升级为 v1alpha2，语法有不兼容变更，可以查看文档
 - **新增** 不再在全局服务集群上安装永久 Harbor 和永久 MinIO
 - **新增** 火种节点需要永久存在，用户安装 minio、chart museum、registry
-- **新增** 商业版新增安装 contour 作为 默认的 ingress-controller
-- **新增** 商业版新增安装 cert-manager
+- **新增** 安装 contour 作为默认的 ingress-controller
+- **新增** 安装 cert-manager
 - **新增** 支持私钥模式的集群部署
 - **新增** 支持外置镜像仓库进行部署
 
@@ -915,7 +910,7 @@
 
 - **优化** 离线包不再包括操作系统的 ISO，需要单独下载，在纯离线的情况下，需要在
   clusterConfig 文件中定义 ISO 的绝对路径
-- **优化** 商业版使用 Contour 作为默认的 ingress-controller
+- **优化** 使用 Contour 作为默认的 ingress-controller
 - **优化** MinIO 支持使用 VIP
 - **优化** coredns 自动注入仓库 VIP 解析
 - **优化** 离线包制作流程，加速打包 Docker 镜像
@@ -961,7 +956,7 @@
 #### 优化
 
 - **优化** 永久 harbor 使用 operator 创建，开启 HTTPS，并使用 Postgressql operator
-- **优化** 商业版使用 Contour 作为默认的 ingress-controller
+- **优化** 使用 Contour 作为默认的 ingress-controller
 - **优化** MinIO 支持使用 VIP
 - **优化** coredns 自动注入仓库 VIP 解析
 - **优化** 离线包制作流程，加速打包 Docker 镜像

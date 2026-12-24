@@ -9,7 +9,7 @@
 
 ## 前提条件
 
-- 已经部署好一个 DCE 全模式，并且火种节点还存活，部署参考文档[离线安装 DCE 商业版](../../install/commercial/start-install.md)
+- 已经部署好一个 DCE 全模式，并且火种节点还存活，部署参考文档[离线安装 DCE](../../install/commercial/start-install.md)
 
 ## 下载并导入 Ubuntu 相关离线包
 

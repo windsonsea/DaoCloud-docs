@@ -1,4 +1,4 @@
-# 离线安装 DCE 商业版
+# 离线安装 DCE
 
 请在安装之前阅读并了解[部署要求](deploy-requirements.md)、[部署架构](deploy-arch.md)、[准备工作](prepare.md)。
 
@@ -729,8 +729,7 @@ Addon 离线包包含一些常用组件的 Helm Chart 离线包，具体清单�
 
         如果你在使用 `-m ./offline/sample/manifest.yaml` 运行命令时报错，可以尝试执行以下替换操作：
 
-        - 对于 DCE 社区版，替换为 `-m ./offline/sample/manifest-community.yaml`  
-        - 对于 DCE 商业版，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
+        对于 DCE，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
 
 2. 安装完成后，命令行会提示安装成功。恭喜您！现在可以通过屏幕提示的 URL 使用默认的账号和密码（admin/changeme）探索全新的 DCE 啦！
 
@@ -740,4 +739,4 @@ Addon 离线包包含一些常用组件的 Helm Chart 离线包，具体清单�
 
         请记录好提示的 URL，方便下次访问。
 
-3. 成功安装 DCE 商业版之后，请联系我们授权：电邮 info@daocloud.io 或致电 400 002 6898。
+3. 成功安装 DCE 之后，请联系我们授权：电邮 info@daocloud.io 或致电 400 002 6898。

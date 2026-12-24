@@ -218,10 +218,8 @@
       <text y="16" font-size="12.5">边缘节点</text>
     </g>
   </g>
-  <!-- ============ 右侧版本范围条（内→外：社区 / 标准 / 高级 / 白金） ============ -->
+  <!-- ============ 右侧版本范围条（内→外：标准 / 高级 / 白金） ============ -->
   <g font-size="14" font-weight="700" text-anchor="middle">
-    <rect x="948" y="360" width="28" height="272" rx="8" fill="#2196F3"/>
-    <text x="962" y="476" fill="#ffffff"><tspan x="962" dy="0">社</tspan><tspan x="962" dy="24">区</tspan><tspan x="962" dy="24">版</tspan></text>
     <rect x="982" y="244" width="28" height="388" rx="8" fill="#00ACC1"/>
     <text x="996" y="418" fill="#ffffff"><tspan x="996" dy="0">标</tspan><tspan x="996" dy="24">准</tspan><tspan x="996" dy="24">版</tspan></text>
     <rect x="1016" y="128" width="28" height="504" rx="8" fill="#43A047"/>

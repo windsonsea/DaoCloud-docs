@@ -1,4 +1,4 @@
-# 在 TencentOS Server 3.1 上部署 DCE 商业版
+# 在 TencentOS Server 3.1 上部署 DCE
 
 本文将介绍如何在 TencentOS Server 3.1 上部署 DCE。
 安装器 v0.9.0 及更高版本支持这种部署方式。
@@ -107,4 +107,4 @@
 
         请记录好提示的 URL，方便下次访问。
 
-8. 成功安装 DCE 商业版之后，请联系我们授权：电邮 [info@daocloud.io](mailto:info@daocloud.io) 或致电 400 002 6898。
+8. 成功安装 DCE 之后，请联系我们授权：电邮 [info@daocloud.io](mailto:info@daocloud.io) 或致电 400 002 6898。

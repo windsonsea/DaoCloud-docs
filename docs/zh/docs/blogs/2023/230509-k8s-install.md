@@ -531,7 +531,6 @@ Usage: ./install.sh [OPTIONS]
 
 ## 更多安装方式
 
-- [保姆式部署三节点 K8s 集群](./230405-step-by-step-dce5.md#k8s)
 - [使用 kubeadm 创建集群](https://kubernetes.io/zh-cn/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/)
 - [使用 kOps 安装 K8s](https://kubernetes.io/zh-cn/docs/setup/production-environment/tools/kops/)
 - [使用 Kubespray 安装 K8s](https://kubernetes.io/zh-cn/docs/setup/production-environment/tools/kubespray/)

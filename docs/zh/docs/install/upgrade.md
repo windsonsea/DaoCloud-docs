@@ -13,7 +13,7 @@
 
 ## 前提条件
 
-- 您需要有一个安装了对应产品的集群环境，参阅[离线化部署商业版](commercial/start-install.md)
+- 您需要有一个安装了对应产品的集群环境，参阅[离线部署 DCE](commercial/start-install.md)
 - 请确保您的火种机器还存活
 - 请确认您想要升级的版本，参阅[版本发布说明](release-notes.md)
 
@@ -194,7 +194,6 @@ Global Flags:
 
     如果你在使用 `-m ./offline/sample/manifest.yaml` 运行命令时报错，可以尝试执行以下替换操作：
 
-    - 对于 DCE 社区版，替换为 `-m ./offline/sample/manifest-community.yaml`  
-    - 对于 DCE 商业版，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
+    - 对于 DCE，替换为 `-m ./offline/sample/manifest-enterprise.yaml`
     - 对于 d.run Token 工厂，替换为 `-m ./offline/sample/manifest-cloud-tokfact.yaml`
     - 对于 d.run AI 操作系统，替换为 `-m ./offline/sample/manifest-cloud.yaml`

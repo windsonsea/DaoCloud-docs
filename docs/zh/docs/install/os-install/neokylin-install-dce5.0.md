@@ -1,4 +1,4 @@
-# 在 NeoKylin Linux Advanced Server V7Update6 上部署 DCE 商业版
+# 在 NeoKylin Linux Advanced Server V7Update6 上部署 DCE
 
 本文将介绍如何在 NeoKylin Linux Advanced Server V7Update6 操作系统上部署 DCE。
 
@@ -123,4 +123,4 @@
 
     ![control-UI](../images/ui-neoky.png)
 
-8. 成功安装 DCE 商业版之后，请联系我们授权：电邮 [info@daocloud.io](mailto:info@daocloud.io) 或致电 400 002 6898。
+8. 成功安装 DCE 之后，请联系我们授权：电邮 [info@daocloud.io](mailto:info@daocloud.io) 或致电 400 002 6898。

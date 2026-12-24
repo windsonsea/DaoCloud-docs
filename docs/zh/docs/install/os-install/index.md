@@ -18,7 +18,7 @@ DCE 5.0 由 `dce5-installer` 部署，安装器本身只依赖 Linux 内核、�
 
 三种安装入口的含义如下：
 
-- **标准安装**：发行版已随离线包提供 os-pkgs，直接按[安装简介](../index.md)中的商业版流程安装即可。
+- **标准安装**：发行版已随离线包提供 os-pkgs，直接按[安装简介](../index.md)中的安装流程安装即可。
 - **专用指南**：安装器需要额外的前置操作（如准备 ISO、预装依赖），本目录提供独立文档，见下方[专用安装指南](#_4)。
 - **自制 OS package**：发行版不在官方清单内，需要先用 kubean 提供的脚本制作 os-pkgs，再开始安装。
 
@@ -128,7 +128,7 @@ DCE 5.0 由 `dce5-installer` 部署，安装器本身只依赖 Linux 内核、�
 - [部署架构](../commercial/deploy-arch.md)：确认本次部署采用哪种模式
 - [部署要求](../commercial/deploy-requirements.md)：硬件、网络、端口与内核的完整要求
 - [前置检查](../commercial/prepare.md)：机器资源与部署前检查
-- [安装简介](../index.md)：社区版与商业版各自的安装流程
+- [安装简介](../index.md)：安装流程
 - [在非主流操作系统上创建集群](../../kpanda/best-practice/use-otherlinux-create-custer.md)：集群侧对非清单发行版的处理方式
 
 [下载中心](https://docs.daocloud.io/download/){ .md-button }

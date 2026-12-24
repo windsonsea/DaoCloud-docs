@@ -56,10 +56,6 @@ Day 1 指的是 Kubernetes 及其所有相关插件的初始部署阶段，
 而 [DaoCloud Network Technology Co. Ltd.](https://www.daocloud.io/en/)
 多年深耕云原生事业，已具备这样的专业资质和能力。
 
-DaoCloud 提供了一套分层的企业级 Kubernetes 平台解决方案。
-这套方案在其云原生社区版基础之上增添了应用商店以及应用交付等能力形成 Day 0 级平台。
-其能力涵盖了 CI/CD 流水线和 GitOps 支持等。
-
 在 Day 0 级方案的基础上，DaoCloud 提供的高级版增加了微服务治理和可观测性。
 而完整的企业白金版则叠加了多云编排和实时数据服务能力。
 
