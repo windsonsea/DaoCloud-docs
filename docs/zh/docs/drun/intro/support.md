@@ -1,1 +1,1 @@
-../../dce/support.md
+../../policy/support.md

@@ -11,7 +11,6 @@ nav:
                   - v1.47.0-20261130 Released: drun/drun-rn/20261130.md
                   - v0.46.0-20261031 Released: drun/drun-rn/20261031.md
                   - v0.45.0-20260930 Released: drun/drun-rn/20260930.md
-              - DaoCloud Support Policy: drun/intro/support.md
           - Quick Start:
               - Overview: drun/quickstart/index.md
               - Install d.run AI Operating System: drun/quickstart/deploy-platform.md
@@ -37,6 +36,14 @@ nav:
                   - Upgrade Modules: drun/install/upgrade.md
                   - Upgrade Notes: drun/install/upgrade-notes.md
               - Release Notes: drun/install/release-notes.md
+          - Product Service Agreements:
+              - Index: drun/policy/index.md
+              - DaoCloud Product Service Agreement: drun/policy/sla.md
+              - DaoCloud Product Privacy Policy: drun/policy/privacy.md
+              - DaoCloud Product Security Whitepaper: drun/policy/security.md
+              - DaoCloud Product Personal Information Collection List: drun/policy/collect-info.md
+              - DaoCloud Product Personal Information Sharing and SDK List: drun/policy/share.md
+              - DaoCloud Product Support Policy: drun/policy/support.md
       - Cloud Native AI:
           - drun/ai-os/index.md
           - LLM Studio:
@@ -902,4 +909,3 @@ nav:
                       - Customize Navigation Bar: drun/ghippo/best-practice/menu/navigator.md
                       - Show/Hide Navigation Bar Menu by Permission: drun/ghippo/best-practice/menu/menu-display-or-hiding.md
                   - System Message: drun/ghippo/best-practice/system-message.md
-

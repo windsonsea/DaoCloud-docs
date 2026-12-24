@@ -1,8 +1,3 @@
----
-hide:
-  - navigation
----
-
 # DaoCloud Product Support Policy
 
 [View or Download the Support Policy PDF](https://harbor-test2.cn-sh2.ufileos.com/docs/download/support.pdf){ .md-button }
@@ -105,7 +100,7 @@ If customers encounter issues while using supported products, DaoCloud will prov
 
 The general process of service support is illustrated in the following diagram:
 
-![Service Process](./images/flow.png)
+![Service Process](images/flow.png)
 
 ### Coverage Time
 
