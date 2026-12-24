@@ -251,6 +251,6 @@ If you have any questions or comments about this Policy, or have complaints or r
 - Email: <info@daocloud.io>
 - Address: 7th Floor, Building 6, No. 99 Jiangwancheng Road, Yangpu District, Shanghai
 
-If your personal information is processed by the deployment environment operator, please contact that operator first; we will assist within a reasonable scope. If you are a former d.run platform user and need to review a historical version of an agreement or inquire about your former account, you may also contact us through the above methods.
+If your personal information is processed by the deployment environment operator, please contact that operator first; we will assist within a reasonable scope.
 
 Unless otherwise agreed in this Policy, we will reply within 5 working days after receiving your message.
