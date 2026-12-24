@@ -14,33 +14,32 @@ Also, please note that before installing `skoala`, you need to install the requi
 
 ## Online Install
 
-If you need to install the Microservice Engine, it is recommended to use the installation package of
-[DCE Enterprise Package](../../install/commercial/start-install.md) for installation. The
-Enterprise Package allows you to install all modules of DCE at once.
+If you need to install the Microservice Engine, it is recommended to install it using the installation
+package of [DCE](../../install/commercial/start-install.md). With DCE, you can install all modules of DCE at once.
 
 !!! note
 
     This document provides instructions for online installation. If you have deployed the offline
-    Enterprise Package, it is recommended to refer to
+    DCE, it is recommended to refer to
     [Offline Upgrade of Microservice Engine](#offline-upgrade) for offline installation or upgrade of the Microservice Engine.
 
-### Install Enterprise Package
+### Install with the DCE Package
 
-When installing the Microservice Engine management components using the Enterprise Package, pay attention
-to the version number of the Enterprise Package ([click here to view the latest version](../../download/index.md)).
+When installing the Microservice Engine management components using DCE, pay attention
+to the version number of DCE ([click here to view the latest version](../../download/index.md)).
 Different operations need to be performed for different versions.
 
-When the version number of the Enterprise Package is **≥ v0.3.29**, the Microservice Engine management
+When the version number of DCE is **≥ v0.3.29**, the Microservice Engine management
 components will be installed by default. However, it is still recommended to check the `manifest.yaml`
 file to confirm that the value of `components/skoala/enable` is set to `true` and that the Helm version
 is specified.
 
-> The Enterprise Package installs the latest tested version by default. Unless there are special
+> DCE installs the latest tested version by default. Unless there are special
 > circumstances, it is not recommended to modify the default Helm version.
 
-??? note "If Enterprise Package ≤ v0.3.28, click here for the corresponding instructions"
+??? note "If DCE ≤ v0.3.28, click here for the corresponding instructions"
 
-    This note only applies to Enterprise Package ≤ v0.3.28. In most cases, your version will be higher
+    This note only applies to DCE ≤ v0.3.28. In most cases, your version will be higher
     than this version.
 
     By default, the Microservice Engine is not installed when executing the installation command.

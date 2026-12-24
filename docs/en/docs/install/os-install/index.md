@@ -133,7 +133,7 @@ The figure below puts the tested kernel of each distribution next to the compone
 - [Deployment Architecture](../commercial/deploy-arch.md): confirm the deployment mode first
 - [Deployment Requirements](../commercial/deploy-requirements.md): complete hardware, network, port, and kernel requirements
 - [Preparation](../commercial/prepare.md): machine resources and pre-deployment checks
-- [Installation Overview](../index.md): installation flow for the Community and Enterprise editions
+- [Installation Overview](../index.md): installation flow
 - [Create Cluster with Non-supported OS](../../kpanda/best-practice/use-otherlinux-create-custer.md): how clusters handle distributions outside the list
 
 [Download Center](https://docs.daocloud.io/en/download/){ .md-button }

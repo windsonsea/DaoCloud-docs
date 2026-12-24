@@ -90,7 +90,7 @@ For more questions, refer to [Installation Troubleshooting](../install/faq.md).
 
 ??? "How to uninstall data from the bootstrap node"
 
-    After deploying the commercial version, if you want to uninstall, in addition to the
+    After deploying DCE, if you want to uninstall, in addition to the
     cluster nodes themselves, you also need to reset the bootstrap node. The reset steps are as follows:
 
     You need to use the `sudo rm -rf` command to delete these three directories:
@@ -370,37 +370,6 @@ For more questions, refer to [Installation Troubleshooting](../install/faq.md).
         ```
 
         At this point, the `router` runs properly and the installation process returns to normal.
-
-### Community Edition Installation Issues
-
-??? "Redis gets stuck when reinstalling the product in a kind cluster"
-
-    Issue: The Redis Pod has been stuck at 0/4 running for a long time, indicating: `primary ClusterIP can not unset`
-
-    1. Delete rfs-mcamel-common-redis in the `mcamel-system` namespace
-
-        ```shell
-        kubectl delete svc rfs-mcamel-common-redis -n mcamel-system
-        ```
-
-    2. Then re-run the installation command.
-
-??? "Failed to install fluent-bit in the community edition"
-
-    Error message:
-
-    ```text
-    DaemonSet is not ready: insight-system/insight-agent-fluent-bit. 0 out of 2 expected pods are ready
-    ```
-
-    Check the Pod logs for the following key information:
-
-    ```text
-    [warn] [net] getaddrinfo(host='mcamel-common-es-cluster-masters-es-http.mcamel-system.svc.cluster.local',errt11):Could not contact DNS servers
-    ```
-
-    The above issue is a bug in fluent-bit. You can refer to an issue in aws/aws-for-fluent-bit:
-    [Seeing `Timeout while contacting DNS servers` with latest v2.19.1](https://github.com/aws/aws-for-fluent-bit/issues/233)
 
 ## Workbench
 

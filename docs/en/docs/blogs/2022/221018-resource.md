@@ -44,8 +44,6 @@ For shared resources, multiple workspaces can share one or more resources. Resou
 After resources are shared, the owner of the workspace only has resource usage rights under the resource limit, and cannot manage resources or adjust the amount of resources that the workspace can use.
 At the same time, shared resources also have certain requirements for the resources themselves. Only hierarchical resources can be shared, such as Cluster-Namespace. Cluster resource owners can share Cluster resources to different workspaces, and limit the workspace to this Cluster. The workspace owner can create multiple Namespaces within the resource quota, but the sum of the resource quotas of the Namespaces cannot exceed the resource quota of the Cluster in the workspace. For Kubernetes resources, the only resource type that can be shared currently is Cluster.
 
-[Free Trial](../../dce/license0.md){ .md-button .md-button--primary }
-
 ## Resource management elements
 
 After installing DCE, the platform will automatically create a root level for the user during the initialization phase. The root level is located at the top level of the resource hierarchy of the resource management module and has no parent. Resource relationships are distributed downwards according to the root level, and up to 5 levels of hierarchy are supported.

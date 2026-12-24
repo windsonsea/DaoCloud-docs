@@ -11,8 +11,8 @@ hide:
     <div><span class="game-kicker">INSTALLER QUEST</span><h2>Installation and upgrade tasks</h2><p>Based on the DCE installation documentation. Options vary by installer version and deployment method.</p></div>
     <div class="game-stats"><div id="game-progress-label" class="game-progress-label"></div><div id="game-score" class="game-score"></div><div id="game-streak" class="game-streak"></div></div>
   </div>
-  <div id="game-progress" class="game-progress" role="progressbar" aria-label="Current level" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"><span id="game-progress-fill"></span></div>
-  <form id="game-jump-form" class="game-jump" novalidate><label for="game-jump-input">Start at level</label><input id="game-jump-input" type="number" min="1" max="20" step="1" value="1" inputmode="numeric" aria-describedby="game-jump-error"><button type="submit">Go</button><span id="game-jump-error" role="status" aria-live="polite"></span></form>
+  <div id="game-progress" class="game-progress" role="progressbar" aria-label="Current level" aria-valuemin="0" aria-valuemax="17" aria-valuenow="0"><span id="game-progress-fill"></span></div>
+  <form id="game-jump-form" class="game-jump" novalidate><label for="game-jump-input">Start at level</label><input id="game-jump-input" type="number" min="1" max="17" step="1" value="1" inputmode="numeric" aria-describedby="game-jump-error"><button type="submit">Go</button><span id="game-jump-error" role="status" aria-live="polite"></span></form>
   <div class="game-grid">
     <section class="game-mission" aria-labelledby="mission-title">
       <span class="game-tag" id="mission-tag"></span><h3 id="mission-title"></h3>

@@ -521,18 +521,3 @@ spec:
 ./dce5-installer generate-config --master=3 --worker=3 --access-type=external
 ```
 
-### For DCE Community Package
-
-``` bash
-# Official online
-./dce5-installer generate-config --install-mode=install-app --access-type=official-service
-
-# Official online simplified version
-./dce5-installer generate-config --install-mode=install-app
-
-# Built-in offline:
-./dce5-installer generate-config --install-mode=install-app --access-type=builtin
-
-# Extend offline:
-./dce5-installer generate-config --install-mode=install-app --access-type=external
-```

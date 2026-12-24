@@ -531,7 +531,6 @@ Usage: ./install.sh [OPTIONS]
 
 ## More ways to install
 
-- [Nanny deployment three-node K8s cluster](./230405-step-by-step-dce5.md#k8s)
 - [Using kubeadm to create a cluster](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/)
 - [Install K8s with kOps](https://kubernetes.io/docs/setup/production-environment/tools/kops/)
 - [Install K8s using Kubespray](https://kubernetes.io/docs/setup/production-environment/tools/kubespray/)

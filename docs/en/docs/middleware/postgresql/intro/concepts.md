@@ -5,7 +5,7 @@ hide:
 
 # Technical Features and Basic Concepts
 
-The containerized PostgreSQL database provided in DCE Enterprise Package offers the following features:
+The containerized PostgreSQL database provided in DCE offers the following features:
 
 - **Multiversion Concurrency Control (MVCC)**
 

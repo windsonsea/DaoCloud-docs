@@ -11,7 +11,6 @@ This page provides video tutorials to help you quickly get started with our prod
 
 <div class="grid cards" markdown>
 
-- :fontawesome-solid-jet-fighter-up: **Installation** [Community and Enterprise Package Installation](install.md)
 - :octicons-heart-fill-24: **Scenario-based Videos** [Scenario-based video tutorials](use-cases.md)
 - :material-microsoft-azure-devops: **Workbench** [CI/CD pipeline](amamba.md)
 - :octicons-container-16: **Container Management** [Infrastructure such as clusters, nodes, and loads](kpanda.md)

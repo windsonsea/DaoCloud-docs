@@ -48,7 +48,6 @@ Practice commands and code in your browser, complete levels, and earn points. Ev
 
 <div class="tf-cta" markdown>
 
-[Free Trial of DCE Community](../dce/license0.md){ .md-button }
 [Learn about d.run](../drun/index.md){ .md-button }
 [Token Factory Overview](../tf/index.md){ .md-button }
 

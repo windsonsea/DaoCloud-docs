@@ -109,7 +109,7 @@ DCE's service mesh has the following advantages compared to other products:
 | Simple and easy to use | No need to modify any business code or manually install proxies — just enable the service mesh feature to experience non-intrusive service governance |
 | Policy-based intelligent routing and elastic traffic management | Weighted, content-based, and TCP/IP routing rules; HTTP session persistence; rate limiting and outlier detection; network connection management; service authentication, authorization, and auditing |
 | Graphical application panoramic topology | Visualized monitoring of link information, abnormal service responses, and long response latency, with invocation chain information for faster problem localization |
-| Enhanced performance and reliability | Control plane and data plane are hardened and performance-optimized on top of the community version |
+| Enhanced performance and reliability | Control plane and data plane are hardened and performance-optimized on top of the Istio community version |
 | Multi-cloud, multi-cluster, and multi-infrastructure | Operations-free managed control plane with unified governance, security, and monitoring; unified service discovery and management for containers, VMs, and other infrastructures |
 | Protocol extension | Supports the Dubbo protocol |
 | Traditional SDK integration | Applications built with Spring Cloud, Dubbo, and other traditional microservice SDKs can be migrated to the cloud native mesh environment without extensive code modification |

@@ -5,10 +5,10 @@ nav:
       - Overview: dce/index.md
       - Learn and Install:
           - DCE Profile:
-              - Free Trial: dce/license0.md
               - Features and Benefits: dce/features.md
               - Use Cases: dce/scenario.md
               - DaoCloud is a KCSP: dce/kcsp.md
+              - License Renewal and Activation: dce/license0.md
               - Release Notes:
                   - Index: dce/dce-rn/index.md
                   - v1.47.0-20261130 Released: dce/dce-rn/20261130.md
@@ -57,13 +57,7 @@ nav:
           - Installation:
               - Overview: install/index.md
               - Install Dependencies: install/install-tools.md
-              - Install DCE Community:
-                  - Resource Planning: install/community/resources.md
-                  - Deploy a Kind Cluster from Scratch: install/community/kind/online.md
-                  - Deploy a K8s Cluster from Scratch: install/community/k8s/k8s-dce-deploy.md
-                  - Online Install in K8s Cluster: install/community/k8s/online.md
-                  - Offline Install in K8s Cluster: install/community/k8s/offline.md
-              - Install DCE Enterprise:
+              - Offline Installation:
                   - Intro: 
                       - Deployment Architecture: install/commercial/deploy-arch.md
                       - Configuration:
@@ -1545,9 +1539,7 @@ nav:
   - Videos:
       - Index: videos/index.md
       - DaoCloud Enterprise:
-          - Get Started:
-              - Installation: videos/install.md
-              - Scenario-based Videos: videos/use-cases.md
+          - Scenario-based Videos: videos/use-cases.md
           - Workbench:
               - Workbench: videos/amamba.md
           - Container:
@@ -1626,12 +1618,8 @@ nav:
           - CNCF Platform Engineering Whitepaper: blogs/2023/230417-cncf-platform-wp.md
           - K8s 1.27 Released: blogs/2023/230412-k8s-1.27.md
           - New Choice of Fixed IP: blogs/2023/230411-spiderpool.md
-          - Step-By-Step Install DCE Community: blogs/2023/230405-step-by-step-dce5.md
           - Edge-Native App Principle: blogs/2023/230317-edge-app-wp.md
-          - Install DCE Community on Linux: blogs/2023/230315-install-on-linux.md
-          - Install DCE Community on macOS: blogs/2023/230315-install-on-macos.md
           - Introduction to KWOK: blogs/2023/230301-kwok.md
-          - Open Source Projects in DCE Community: blogs/2023/230214-open-projects.md
           - DaoCloud and K8s: blogs/2023/230214-daocloud_k8s.md
           - DCE Dev Quotations: blogs/2023/230201-peter.md
           - 2023 Cloud Native Forecast: blogs/2023/230201-forecast.md

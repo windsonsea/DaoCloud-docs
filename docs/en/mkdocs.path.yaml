@@ -101,7 +101,9 @@ plugins:
       redirect_maps:
         "api.md": "dce/index.md"
         "dce/what-is-dce.md": "dce/index.md"
-        "install/install-dce.md": "install/community/k8s/online.md"
+        "install/install-dce.md": "install/commercial/start-install.md"
+        "trial/index.md": "dce/license0.md"
+        "videos/install.md": "install/index.md"
         "dce/what.md": "dce/index.md"
         "dce/support.md": "policy/support.md"
         "insight/user-guide/quickstart/jvm-monitor/otel-java-agent.md": "insight/quickstart/otel/java/jvm-monitor/otel-java-agent.md"

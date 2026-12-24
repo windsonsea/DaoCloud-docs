@@ -1,4 +1,4 @@
-# Install DCE Enterprise on OpenShift OCP
+# Install DCE on OpenShift OCP
 
 This page describes how to install DCE on OCP.
 
@@ -76,8 +76,7 @@ This page describes how to install DCE on OCP.
 
          If you encounter an error when running the command with `-m ./offline/sample/manifest.yaml`, try the following replacements:
 
-         - For DCE Community, replace it with `-m ./offline/sample/manifest-community.yaml`
-         - For DCE Enterprise, replace it with `-m ./offline/sample/manifest-enterprise.yaml`
+         For DCE, replace it with `-m ./offline/sample/manifest-enterprise.yaml`
 
 6. After the installation is complete, the command line will prompt that the installation is successful. congratulations! :smile: Now you can use the default account and password (admin/changeme) to explore the new DCE through the URL prompted on the screen!
 
@@ -87,4 +86,4 @@ This page describes how to install DCE on OCP.
 
          Please record the prompted URL for your next visit.
 
-7. After successfully installing DCE Enterprise, please contact us for authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.
+7. After successfully installing DCE, please contact us for authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.

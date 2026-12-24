@@ -16,7 +16,7 @@ to an AMD architecture worker cluster with CentOS 7.9 operating system.
 ## Prerequisites
 
 - A DCE Full Mode deployment has been successfully completed, and the bootstrap node is still alive.
-  Refer to the documentation [Offline Installation of DCE Enterprise](../../install/commercial/start-install.md) for the deployment process.
+  Refer to the documentation [Offline Installation of DCE](../../install/commercial/start-install.md) for the deployment process.
 - A worker cluster with AMD architecture and CentOS 7.9 operating system has been created through the
   DCE platform. Refer to the documentation
   [Creating a Worker Cluster](../user-guide/clusters/create-cluster.md) for the creation process.

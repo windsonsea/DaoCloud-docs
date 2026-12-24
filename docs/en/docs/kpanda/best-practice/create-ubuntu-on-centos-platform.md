@@ -16,7 +16,7 @@ This page explains how to create an Ubuntu worker cluster on an existing CentOS.
 
 ## Prerequisite
 
-- A fully deployed DCE system, with the bootstrap node still active. For deployment reference, see the documentation [Offline Install DCE Enterprise](../../install/commercial/start-install.md).
+- A fully deployed DCE system, with the bootstrap node still active. For deployment reference, see the documentation [Offline Install DCE](../../install/commercial/start-install.md).
 
 ## Download and Import Ubuntu Offline Packages
 

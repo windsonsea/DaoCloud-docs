@@ -1,4 +1,4 @@
-# Deploy DCE Enterprise on Oracle Linux R9/R8 U1
+# Deploy DCE on Oracle Linux R9/R8 U1
 
 This page will guide you on how to deploy DCE on Oracle Linux R9/R8 U1.
 Installer v0.8.0 and higher versions support this deployment method.
@@ -117,5 +117,5 @@ Installer v0.8.0 and higher versions support this deployment method.
 
         Please make sure to record the URL provided for future access.
 
-9. After successfully installing DCE Enterprise, please contact us for
+9. After successfully installing DCE, please contact us for
    authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.

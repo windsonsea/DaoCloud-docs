@@ -7,13 +7,13 @@ hide:
 
 The Device Management module requires installing both the frontend UI component and the backend service component.  
 Starting from DCE installer v0.33.0 and above, installation of the Device Management frontend UI component is supported and **does not require manual installation**.  
-Please contact the delivery support team to obtain the commercial installation package.
+Please contact the delivery support team to obtain the DCE installation package.
 
 The installation process is as follows:
 
 1. Install the frontend UI component `topohub-dashboard`
 
-    For the commercial version installation process, please refer to the [installation guide](../../install/index.md).
+    For the installation process, please refer to the [installation guide](../../install/index.md).
 
     By default, the `topohub-dashboard` component is not installed. Please update the **manifest** first.
 

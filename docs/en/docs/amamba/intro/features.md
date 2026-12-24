@@ -5,7 +5,7 @@ hide:
 
 # Workbench Features
 
-The Workbench is a module included in DCE Enterprise Package, providing the following features.
+The Workbench is a module included in DCE, providing the following features.
 
 | **Features** | **Description** |
 |-------------|---------|

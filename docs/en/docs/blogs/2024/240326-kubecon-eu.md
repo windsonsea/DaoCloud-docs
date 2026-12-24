@@ -60,10 +60,6 @@ while day 2 refers to full production of multiple Kubernetes clusters, often in 
 Few vendors other than long-term market incumbents have the wherewithal to support all three days.
 [DaoCloud Network Technology Co. Ltd.](https://www.daocloud.io/en/), however, has plunged into the deep end.
 
-DaoCloud offers a layered enterprise Kubernetes platform solution. It provides a day 0 platform that
-adds an app store and application delivery capabilities to its cloud-native community edition foundation.
-These capabilities include CI/CD pipelines and GitOps support.
-
 On top of this day 0 offering, DaoCloud’s advanced offering adds microservice governance and observability.
 The full enterprise premium edition layers on multicloud orchestration and real-time data services.
 

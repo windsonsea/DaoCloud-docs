@@ -13,11 +13,11 @@ The Kubernetes community supports three version ranges, such as 1.30, 1.31, and 
 For example, if the latest community version 1.32 has already been released, the version range supported by the community is 1.30, 1.31, and 1.32.
 [View the latest version range supported by the Kubernetes community](https://kubernetes.io/releases/version-skew-policy/#supported-versions).
 
-To ensure the security and stability of clusters, the version range supported when creating a cluster through the interface in DCE is consistent with the community version, but the recommended version is always **one version lower** than the Kubernetes community.
+To ensure the security and stability of clusters, the version range supported when creating a cluster through the interface in DCE is consistent with the Kubernetes community version, but the recommended version is always **one version lower** than the Kubernetes community.
 
 For example, if the version range supported by the community is 1.30, 1.31, and 1.32, then the version range for creating worker clusters through the interface in DCE is 1.30, 1.31, and 1.32, and a stable version such as v1.31.6 will be recommended to users.
 
-In addition, the version range for creating worker clusters through the interface in DCE stays highly synchronized with the community. When the community version is incremented, the version range for creating worker clusters through the interface in DCE is also incremented by one version accordingly.
+In addition, the version range for creating worker clusters through the interface in DCE stays highly synchronized with the community. When the Kubernetes community version is incremented, the version range for creating worker clusters through the interface in DCE is also incremented by one version accordingly.
 
 ## Kubernetes Version Support Range
 

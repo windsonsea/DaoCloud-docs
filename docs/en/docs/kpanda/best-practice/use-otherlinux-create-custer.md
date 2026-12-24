@@ -10,7 +10,7 @@ Next, we will use the openAnolis operating system as an example to demonstrate h
 
 ## Prerequisites
 
-- DCE Full Mode has been deployed following the documentation: [Offline Installation of DCE Enterprise](../../install/commercial/start-install.md).
+- DCE Full Mode has been deployed following the documentation: [Offline Installation of DCE](../../install/commercial/start-install.md).
 - At least one node with the same architecture and version that can connect to the internet.
 
 ## Online Node - Building an Offline Package

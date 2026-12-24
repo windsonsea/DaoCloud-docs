@@ -3,7 +3,7 @@ MTPE: ModetaNiu
 date: 2026-04-27
 ---
 
-# Offline Install DCE Enterprise
+# Offline Install DCE
 
 Ensure that you have read and understood the [deployment requirements](deploy-requirements.md),
 [deployment architecture](deploy-arch.md), and [preparation](prepare.md) before installation.
@@ -753,8 +753,7 @@ For detailed parameter introduction, refer to [clusterConfig.yaml](cluster-confi
 
         If you encounter an error when running the command with `-m ./offline/sample/manifest.yaml`, you can try the following replacements:
 
-        - For DCE Community Edition, replace it with `-m ./offline/sample/manifest-community.yaml`
-        - For DCE Enterprise, replace it with `-m ./offline/sample/manifest-enterprise.yaml`
+        For DCE, replace it with `-m ./offline/sample/manifest-enterprise.yaml`
 
 1. After the installation is complete, the command line will prompt a successful installation.
    Congratulations! Now you can explore the brand new DCE using the URL provided with the
@@ -766,5 +765,5 @@ For detailed parameter introduction, refer to [clusterConfig.yaml](cluster-confi
 
         Please record the provided URL for future access.
 
-1. After successfully installing DCE Enterprise, contact us for
+1. After successfully installing DCE, contact us for
    authorization: email info@daocloud.io or call 400 002 6898.

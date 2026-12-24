@@ -414,7 +414,7 @@ the evolution path and feature changes of each version. [Upgrade Notes](../quick
 #### Insight Agent
 
 - **Fixed** an issue where Pod JVM metrics panel had no data
-- **Fixed** an issue where some parameters were not mandatory when installing insight-agent in DCE Community
+- **Fixed** an issue where some parameters were not mandatory when installing insight-agent
 
 ## 2024-06-30
 

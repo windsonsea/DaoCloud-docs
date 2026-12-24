@@ -1,4 +1,4 @@
-# Deploy DCE Enterprise on TencentOS Server 3.1
+# Deploy DCE on TencentOS Server 3.1
 
 This document will guide you on how to deploy DCE on TencentOS Server 3.1.
 Installer v0.9.0 and higher versions support this deployment method.
@@ -110,4 +110,4 @@ Installer v0.9.0 and higher versions support this deployment method.
 
         Please make a note of the provided URL for future access.
 
-8. After successfully installing DCE Enterprise, please contact us for authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.
+8. After successfully installing DCE, please contact us for authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.
