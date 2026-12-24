@@ -103,6 +103,7 @@ plugins:
         "dce/what-is-dce.md": "dce/index.md"
         "install/install-dce.md": "install/community/k8s/online.md"
         "dce/what.md": "dce/index.md"
+        "dce/support.md": "policy/support.md"
         "insight/user-guide/quickstart/jvm-monitor/otel-java-agent.md": "insight/quickstart/otel/java/jvm-monitor/otel-java-agent.md"
         "insight/user-guide/quickstart/otel/otel.md": "insight/quickstart/otel/otel.md"
         "insight/quickstart/jvm-monitor/jmx-exporter.md": "insight/quickstart/otel/java/jvm-monitor/jmx-exporter.md"
