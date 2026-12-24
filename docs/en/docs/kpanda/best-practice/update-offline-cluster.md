@@ -27,7 +27,7 @@ The overall approach is as follows:
 
 ## Building the Offline Package on an Internet-Connected Node { #building-the-offline-package-on-an-integrated-node }
 
-Since the offline environment cannot connect to the internet, prepare an **internet-connected node** to build the incremental offline package and start Docker or Podman on it. Refer to [How to Install Docker?](../../blogs/2023/230315-install-on-linux.md)
+Since the offline environment cannot connect to the internet, prepare an **internet-connected node** to build the incremental offline package and start Docker or Podman on it. Refer to [How to Install Docker?](https://docs.docker.com/engine/install/)
 
 1. Check the status of the Docker service on the internet-connected node.
 

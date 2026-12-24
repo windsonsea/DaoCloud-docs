@@ -1,4 +1,4 @@
-# Deploy DCE Enterprise on UOS V20 (1020a)
+# Deploy DCE on UOS V20 (1020a)
 
 This page introduces how to deploy DCE on UOS V20(1020a).
 Installer v0.6.0 and higher versions support this deployment method.
@@ -114,4 +114,4 @@ Installer v0.6.0 and higher versions support this deployment method.
 
         Please record the prompted URL for your next visit.
 
-9. After successfully installing DCE Enterprise, please contact us for authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.
+9. After successfully installing DCE, please contact us for authorization: email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.

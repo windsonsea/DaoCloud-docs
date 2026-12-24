@@ -657,7 +657,7 @@ understand the evolution path and feature changes from release to release.
 #### Improvements
 
 - **Improved** the refresh time for the Pod list in kpanda after adding a large number of clusters
-- **Upgraded** gpu-operator to v23.9.0 to reduce the gap with the community version
+- **Upgraded** gpu-operator to v23.9.0 to reduce the gap with the Kubernetes community version
 - **Improved** backup and restore process for entire namespaces (including CR and PVC-related content)
   to display partial success and failure information
 

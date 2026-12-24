@@ -5,13 +5,13 @@ date: 2024-05-11
 
 # Upgrade DCE Standard to Platinum
 
-DCE supports multiple versions, and all versions except DCE Community are DCE Enterprise. This page demonstrates how to upgrade from DCE Standard to DCE Platinum.
+DCE supports multiple versions. This page demonstrates how to upgrade from DCE Standard to DCE Platinum.
 
-![Modules](https://docs.daocloud.io/daocloud-docs-images/docs/en/docs/images/dce-modules04.jpg)
+![Modules](./images/dce-modules04.png)
 
 ## Prerequisites
 
-- You need to have a cluster environment of DCE, refer to [Offline Deployment of DCE Enterprise](commercial/start-install.md)
+- You need to have a cluster environment of DCE, refer to [Offline Deployment of DCE](commercial/start-install.md)
 - Ensure that your bootstrap machine is still alive, and the corresponding offline package of the current environment is still available. Otherwise, you need to redownload it.
 
 ## Steps

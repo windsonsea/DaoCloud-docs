@@ -11,7 +11,7 @@ Virtnest, built on KubeVirt, manages virtual machines as cloud native applicatio
 
 !!! note
 
-    The Virtual Machine, __Virtnest__ , is a feature exclusive to the DCE Enterprise Package (Standard, Advanced, and Platinum editions).
+    The Virtual Machine, __Virtnest__ , is a feature exclusive to DCE (Standard, Advanced, and Platinum editions).
 
 ## Product Architecture
 

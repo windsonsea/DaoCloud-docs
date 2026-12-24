@@ -7,8 +7,6 @@ hide:
 
 # Uninstall
 
-## Uninstall DCE Community
-
 Run the following commands in order to uninstall the product from your environment.
 
 !!! warning

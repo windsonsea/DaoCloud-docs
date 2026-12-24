@@ -496,7 +496,6 @@ component in the mainfest.yaml file during the upgrade process.
 - **Improved** The installer supports merging images for multiple architectures by calling the upstream function of `kubean`.
 - **Improved** Enable the `localArtifactSet` configuration only in offline mode.
 - **Improved** Add compatibility support for older versions of Kubernetes in the `kubean` component.
-- **Improved** Remove the bootstrap node check in the Community Edition.
 - **Improved** Use `LocalArtifactSet` only in offline scenarios.
 
 #### Bug Fixes
@@ -540,7 +539,7 @@ component in the mainfest.yaml file during the upgrade process.
 
 #### Improvements
 
-- **Improved** Removed CPU/Memory resource request and limit for Global Management, Container Management, and Observability components in community edition minimal installation with `-z` flag.
+- **Improved** Removed CPU/Memory resource request and limit for Global Management, Container Management, and Observability components in minimal installation with `-z` flag.
 - **Improved** error handling for installer's `-m` parameter, now it throws an error and exits installation when manifest file is not specified for `-m`.
 - **Improved** Enhanced logging display for upgrade functionality.
 - **Improved** Adapted containerd-related parameters from kubean.
@@ -762,7 +761,7 @@ If the output is different from the above cases, follow the upgrade instructions
 
 #### Bug Fixes
 
-- **Fixed** Binary output of DCE Community manifest was incorrect
+- **Fixed** Binary output of manifest was incorrect
 
 ## 2023-4-30
 
@@ -848,7 +847,7 @@ If the output is different from the above cases, follow the upgrade instructions
 - **Improved** bootstrapping node inotify parameters
 - **Improved** the full-mode online installation experience
 - **Improved** clusterConfig structure and configuration
-- **Improved** DCE Community allows not to check clusterConfig format and parameters
+- **Improved** certain versions allow not to check clusterConfig format and parameters
 - **Improved** installer execution scheduler log output
 
 #### Fixes
@@ -897,15 +896,15 @@ If the output is different from the above cases, follow the upgrade instructions
 - **Added** The syntax of clusterConfig has been upgraded from v1alpha1 to v1alpha2, the syntax has incompatible changes, you can check the documentation
 - **Added** No longer install permanent Harbor and permanent MinIO on the global service cluster
 - **Added** bootstrapping nodes need to exist permanently, users install minio, chart museum, registry
-- **Added** installation of contour as default ingress-controller for commercial version
-- **Added** New installation of cert-manager in commercial version
+- **Added** installation of contour as the default ingress-controller
+- **Added** installation of cert-manager
 - **Added** support cluster deployment in private key mode
 - **Added** supports external container registry for deployment
 
 #### Improvements
 
 - **Improved** The offline package no longer includes the ISO of the operating system, which needs to be downloaded separately. In the case of pure offline, the absolute path of the ISO needs to be defined in the clusterConfig file
-- **Improved** Commercial version uses Contour as default ingress-controller
+- **Improved** uses Contour as the default ingress-controller
 - **Improved** MinIO supports using VIP
 - **Improved** coredns automatically inject registry VIP analysis
 - **Improved** the offline package production process and speed up the packaging of Docker images
@@ -950,7 +949,7 @@ If the output is different from the above cases, follow the upgrade instructions
 #### Improvements
 
 - **Improved** Create permanent harbor with operator, enable HTTPS, and use Postgressql operator.
-- **Improved** Commercial version uses contour as default ingress-controller.
+- **Improved** uses contour as default ingress-controller.
 - **Improved** MinIO supports using VIP.
 - **Improved** coredns is automatically injected into registry VIP resolution.
 - **Improved** the offline package production process and speed up the packaging of docker images.

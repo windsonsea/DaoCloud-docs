@@ -235,12 +235,11 @@ With DCE's cloud native DNA, enterprises can fully leverage the advantages of bo
 
     ---
 
-    DCE supports both [offline](../install/community/k8s/offline.md) and [online](../install/community/k8s/online.md) installation methods,
-    and can be installed on [various Linux distributions](../install/os-install/uos-v20-install-dce5.0.md).
+    DCE supports both offline and online installation. For details, see [Install DCE](../install/commercial/start-install.md),
+    or install it on [various Linux distributions](../install/os-install/uos-v20-install-dce5.0.md).
 
     - [Install Dependencies](../install/install-tools.md)
-    - [Install Community Package](../install/community/resources.md)
-    - [Install Enterprise Package](../install/commercial/deploy-requirements.md)
+    - [Install DCE](../install/commercial/deploy-requirements.md)
     - [Install on Different Linux Distributions](../install/os-install/uos-v20-install-dce5.0.md)
     - [Install on Different K8s Versions](../install/k8s-install/ocp-install-dce5.0.md)
     - [Download/Install/Upgrade Modules](../install/index.md#offline-upgrade-for-sub-modules)

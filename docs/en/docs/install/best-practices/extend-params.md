@@ -36,7 +36,7 @@ For configurable parameters supported by Kubespray, refer to the [community docu
 
 ## Configuring Extended Parameters When Installing a Global Cluster
 
-Refer to [Step 2 of the Offline Installation of DCE Commercial Version](../commercial/start-install.md/#step-2-edit-clusterconfigyaml).
+Refer to [Step 2 of the Offline Installation of DCE](../commercial/start-install.md/#step-2-edit-clusterconfigyaml).
 
 In the [ClusterConfig.yml](../commercial/cluster-config.md) configuration file, update the `kubeanConfig` parameter information as follows:
 

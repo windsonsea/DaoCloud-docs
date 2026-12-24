@@ -1,4 +1,4 @@
-# Deploying DCE Enterprise on NeoKylin Linux Advanced Server V7Update6
+# Deploying DCE on NeoKylin Linux Advanced Server V7Update6
 
 This article will introduce how to deploy DCE on the NeoKylin Linux Advanced Server V7Update6 operating system.
 
@@ -123,4 +123,4 @@ This article will introduce how to deploy DCE on the NeoKylin Linux Advanced Ser
 
     <!-- ![control-UI](../images/ui-neoky.png) -->
 
-8. After successfully installing DCE Enterprise, please contact us for authorization: Email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.
+8. After successfully installing DCE, please contact us for authorization: Email [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.

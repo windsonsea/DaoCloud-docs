@@ -8,9 +8,7 @@
 
 ## DCE Installation Status
 
-- For DCE Community installations, the Kubernetes audit log switch was not operated during the management cluster
-  installation process.
-- For DCE Enterprise installations, the Kubernetes audit log switch is enabled by default.
+- For DCE installations, the Kubernetes audit log switch is enabled by default.
     - To set it to default off, you can modify the installer's __clusterConfig.yaml__ file 
       (set __logPath__ to empty "").
 - The collection of Kubernetes audit logs switch is disabled by default for the management cluster.
@@ -18,7 +16,7 @@
 
 ## Management Cluster Collection of Kubernetes Audit Logs Switch
 
-### DCE Enterprise Installation Environment
+### DCE Installation Environment
 
 #### Confirm Enabling Kubernetes Audit Logs
 
@@ -78,66 +76,6 @@ in the previous section's step 4: updating the helm value configuration.
 
 ```shell
 helm upgrade --install --create-namespace --version ${insight_version_code} --cleanup-on-fail insight-agent chartmuseum/insight-agent -n insight-system -f insight-agent-values-bak.yaml --set global.exporters.auditLog.kubeAudit.enabled=false
-```
-
-### DCE Community Online Installation Environment
-
-!!! note
-
-   If installing DCE Community in a Kind cluster, perform the following steps inside the Kind container.
-
-#### Confirm Enabling Kubernetes Audit Logs
-
-Run the following command to check if audit logs are generated under the __/var/log/kubernetes/audit__ directory. 
-If they exist, it means that Kubernetes audit logs are successfully enabled.
-
-```shell
-ls /var/log/kubernetes/audit
-```
-
-If they are not enabled, please refer to the [documentation on enabling/disabling Kubernetes audit logs](open-k8s-audit.md).
-
-#### Enable Collection of Kubernetes Audit Logs Process
-
-1. Save the current values.
-
-    ```shell
-    helm get values insight-agent -n insight-system -o yaml > insight-agent-values-bak.yaml
-    ```
-
-2. Get the current version number ${insight_version_code} and update the configuration.
-
-    ```shell
-    insight_version_code=`helm list -n insight-system |grep insight-agent | awk {'print $10'}`
-    ```
-
-3. Update the helm value configuration.
-
-    ```shell
-    helm upgrade --install --create-namespace --version ${insight_version_code} --cleanup-on-fail insight-agent insight-release/insight-agent -n insight-system -f insight-agent-values-bak.yaml --set global.exporters.auditLog.kubeAudit.enabled=true
-    ```
-
-    If the upgrade fails due to an unsupported version, check if the helm repo used in the command has that version.
-    If not, retry after you updated the helm repo.
-
-    ```shell
-    helm repo update insight-release
-    ```
-
-4. Restart all fluentBit pods under the insight-system namespace.
-
-    ```shell
-    fluent_pod=`kubectl get pod -n insight-system | grep insight-agent-fluent-bit | awk {'print $1'} | xargs`
-    kubectl delete pod ${fluent_pod} -n insight-system
-    ```
-
-#### Disable Collection of Kubernetes Audit Logs
-
-The remaining steps are the same as enabling the collection of Kubernetes audit logs, with only a modification 
-in the previous section's step 3: updating the helm value configuration.
-
-```shell
-helm upgrade --install --create-namespace --version ${insight_version_code} --cleanup-on-fail insight-agent insight-release/insight-agent -n insight-system -f insight-agent-values-bak.yaml --set global.exporters.auditLog.kubeAudit.enabled=false
 ```
 
 ## Change Worker Cluster

@@ -1,4 +1,4 @@
-# Install DCE Enterprise Package on Alibaba Cloud ECS
+# Install DCE on Alibaba Cloud ECS
 
 This page will guide you through the process of installing DCE on Alibaba Cloud ECS.
 

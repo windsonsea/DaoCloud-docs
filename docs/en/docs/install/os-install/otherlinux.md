@@ -1,4 +1,4 @@
-# Deploy DCE Enterprise on Other Linux Distributions
+# Deploy DCE on Other Linux Distributions
 
 This page introduces how to deploy DCE on other Linux distributions.
 Installer v0.7.0 and higher versions support this deployment method.
@@ -267,5 +267,5 @@ Other Linux is essentially because DCE does not provide the installation system 
 
         Please record the prompted URL for your next visit.
 
-7. After successfully installing DCE Enterprise, please contact us for authorization: email
+7. After successfully installing DCE, please contact us for authorization: email
    [info@daocloud.io](mailto:info@daocloud.io) or call 400 002 6898.

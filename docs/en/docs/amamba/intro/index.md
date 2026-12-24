@@ -66,7 +66,7 @@ facilitating progressive delivery.
 ## Deploy
 
 It is recommended to install Workbench using the
-[DCE Enterprise Package](../../install/commercial/start-install.md),
+[DCE Package](../../install/commercial/start-install.md),
 as it installs all modules of DCE at once, without worrying about component compatibility.
 
 However, if you want to install or upgrade the Workbench module separately, run the following command successively:

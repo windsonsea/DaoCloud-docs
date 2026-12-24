@@ -613,7 +613,6 @@ DaoCloud is a global open-source pioneer in AI, accelerating enterprise AI trans
 
 <div class="tf-cta" markdown>
 
-[Apply for DCE Community Free Trial](./dce/license0.md){ .md-button }
 [Learn about d.run](drun/index.md){ .md-button }
 [Token Factory Overview](tf/index.md){ .md-button }
 

@@ -97,8 +97,7 @@ control plane, thereby achieving an independent high-availability etcd.
 
          If you encounter an error when running the command with `-m ./offline/sample/manifest.yaml`, try the following replacements:
 
-         - For DCE Community, replace it with `-m ./offline/sample/manifest-community.yaml`
-         - For DCE Enterprise, replace it with `-m ./offline/sample/manifest-enterprise.yaml`
+         For DCE, replace it with `-m ./offline/sample/manifest-enterprise.yaml`
 
 5. After the installation is complete, check whether etcd has been deployed on the
    current cluster and control plane nodes.

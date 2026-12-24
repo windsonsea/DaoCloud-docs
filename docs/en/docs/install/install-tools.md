@@ -5,10 +5,7 @@ date: 2024-03-07
 
 # Install Dependencies
 
-Before installing DCE, you need to install some dependencies.
-
-- For DCE Community, install the dependencies on the K8s Master node.
-- For DCE Enterprise, install the dependencies on the [Bootstrap Node](./commercial/deploy-arch.md).
+Before installing DCE, install the dependencies on the [Bootstrap Node](./commercial/deploy-arch.md) first.
 
 !!! note
 
@@ -44,17 +41,9 @@ Before installing DCE, you need to install some dependencies.
 
 2. Start the online installation of prerequisites.
 
-    - For DCE Community:
-
-        ```bash
-        bash install_prerequisite_${VERSION}.sh online community
-        ```
-
-    - For DCE Enterprise:
-
-        ```bash
-        bash install_prerequisite_${VERSION}.sh online full
-        ```
+    ```bash
+    bash install_prerequisite_${VERSION}.sh online full
+    ```
 
 ## Offline Install Dependencies
 
@@ -84,21 +73,10 @@ Offline installation means that the target host is in an offline state and canno
 
 3. Perform the offline installation.
 
-    - For DCE Community:
+    ```bash
+    export BINARY_TAR=prerequisite_${VERSION}_amd64.tar.gz
+    chmod +x install_prerequisite_${VERSION}.sh
+    ./install_prerequisite_${VERSION}.sh offline full
+    ```
 
-        ```bash
-        export BINARY_TAR=prerequisite_${VERSION}_amd64.tar.gz
-        chmod +x install_prerequisite_${VERSION}.sh
-        ./install_prerequisite_${VERSION}.sh offline community
-        ```
-
-    - For DCE Enterprise:
-
-        ```bash
-        export BINARY_TAR=prerequisite_${VERSION}_amd64.tar.gz
-        chmod +x install_prerequisite_${VERSION}.sh
-        ./install_prerequisite_${VERSION}.sh offline full
-        ```
-
-You can now proceed to install DCE [Community](community/resources.md) or
-[Enterprise](commercial/deploy-requirements.md).
+You can now proceed to install [DCE](commercial/deploy-requirements.md).

@@ -1,6 +1,6 @@
 # Lightweight Deployment Trimming Plan Verification
 
-Considering that in some scenarios, especially in the military industry, cloud software deployment faces stringent resource constraints, this document introduces a lightweight trimming and verification plan for deploying **DCE Community Edition**, aiming to meet customers' requirements for lightweight deployment.
+Considering that in some scenarios, especially in the military industry, cloud software deployment faces stringent resource constraints, this document introduces a lightweight trimming and verification plan, aiming to meet customers' requirements for lightweight deployment.
 
 This trimming plan is verified step by step through four phases, detailed as follows:
 
@@ -83,7 +83,7 @@ Estimated memory consumption of removable components:
 | kangaroo | 277.25 MiB (0.27 GiB) |
 | Total | 6.24 GiB |
 
-If these four categories of components are not installed, the estimated memory consumption would be **7.36 GiB**. However, previous community edition trimming tests (without these four components) showed that 8 GB memory could only run the system barely, and the system was unstable.
+If these four categories of components are not installed, the estimated memory consumption would be **7.36 GiB**. However, previous trimming tests (without these four components) showed that 8 GB memory could only run the system barely, and the system was unstable.
 
 **Phase 2 Optimization**
 
@@ -111,7 +111,7 @@ Optimization item: remove ES (replicas = 0), based on [issue 2268](https://gitla
 
 ## Conclusion
 
-This lightweight plan is derived by progressively trimming and scaling down a full **K8s + DCE5 Community Edition** environment under sufficient memory, reaching an idle state. Based on the memory statistics, the total memory just meets the requirements.
+This lightweight plan is derived by progressively trimming and scaling down under sufficient memory, reaching an idle state. Based on the memory statistics, the total memory just meets the requirements.
 
 In actual real-world scenarios, with an **8Gi memory environment**, installation proceeds sequentially (adaptive trimming).
 However, since some steps at the end require manually executing scripts, it triggers **deploy rolling updates**, causing a temporary surge in memory demand.

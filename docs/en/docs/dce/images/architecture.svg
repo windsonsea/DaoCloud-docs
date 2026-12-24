@@ -221,10 +221,8 @@
       <text y="16" font-size="12.5">Edge Node</text>
     </g>
   </g>
-  <!-- ============ Version bars (inner to outer: Community / Standard / Premium / Platinum) ============ -->
+  <!-- ============ Version bars (inner to outer: Standard / Premium / Platinum) ============ -->
   <g font-size="14" font-weight="700" text-anchor="middle">
-    <rect x="948" y="360" width="28" height="272" rx="8" fill="#2196F3"/>
-    <text x="957" y="496" fill="#ffffff" transform="rotate(90 957 496)">Community</text>
     <rect x="982" y="244" width="28" height="388" rx="8" fill="#00ACC1"/>
     <text x="991" y="438" fill="#ffffff" transform="rotate(90 991 438)">Standard</text>
     <rect x="1016" y="128" width="28" height="504" rx="8" fill="#43A047"/>

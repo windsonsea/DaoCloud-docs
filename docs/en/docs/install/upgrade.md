@@ -12,7 +12,7 @@ Upgrading product components includes upgrading functional modules and infrastru
 
 ## Prerequisites
 
-- You need to have a proper cluster environment. See [Offline Deployment of the Commercial Edition](commercial/start-install.md).
+- You need to have a proper cluster environment. See [Offline Deployment of DCE](commercial/start-install.md).
 - Ensure that your bootstrap machine is still available.
 - Confirm the target version you want to upgrade to. See [Release Notes](release-notes.md).
 
@@ -198,7 +198,6 @@ Upgrade parameter descriptions:
 
     If you encounter an error when running the command with `-m ./offline/sample/manifest.yaml`, try the following replacements:
 
-    - For Community Edition, replace it with `-m ./offline/sample/manifest-community.yaml`.
-    - For Commercial Edition, replace it with `-m ./offline/sample/manifest-enterprise.yaml`.
+    - For DCE, replace it with `-m ./offline/sample/manifest-enterprise.yaml`.
     - For d.run Token Factory, replace it with `-m ./offline/sample/manifest-cloud-tokfact.yaml`.
     - For d.run AI OS, replace it with `-m ./offline/sample/manifest-cloud.yaml`.
